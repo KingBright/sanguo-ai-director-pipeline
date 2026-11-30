@@ -1,0 +1,500 @@
+{
+  "title": "剩下的半份 · 从付款到第一口（逻辑试剪）",
+  "status": "review_candidate",
+  "audio_mode": "native_joint_generation",
+  "continuity_required": true,
+  "fps": 24,
+  "source_frame_interval": "[first_frame, end_frame), zero-based",
+  "capture": {
+    "date": "2026-11-30",
+    "provider": "Google Flow",
+    "new_takes_model": "Omni 1.2 Flash",
+    "mode": "frames",
+    "count_per_submission": 1,
+    "quote_total_credits": 135
+  },
+  "sources": {
+    "order-source.mp4": {
+      "flow_title": "Mother buying half a pizza",
+      "sha256": "462e275be0c5e41347530a96fde120308a0a7aff2c5079725f0686749cc708c1",
+      "frames": 240,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "existing_project_video",
+      "status": "selected_ranges",
+      "previous_integrity_entry": "raw/02-payment.mp4"
+    },
+    "cut-source.mp4": {
+      "flow_title": "Hand cutting pizza on board",
+      "sha256": "a9c037ffaa6477cc4ac35d9fbb0b3b78120e5e7802c8963a71e0596d3fa47e90",
+      "frames": 144,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "existing_project_video",
+      "status": "selected_ranges",
+      "previous_integrity_entry": "raw/04-cut.mp4"
+    },
+    "transfer-source.mp4": {
+      "flow_title": "Person serving pizza slice onto …",
+      "sha256": "0fe6565924227c09769b2f79a804b14156fbc4b78321304ebff8308e6601bf68",
+      "frames": 192,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "existing_project_video",
+      "status": "selected_ranges",
+      "previous_integrity_entry": "raw/05-transfer.mp4"
+    },
+    "refusal-source.mp4": {
+      "flow_title": "Boy offering food to mother",
+      "sha256": "21ab09d599334a7438749036b322335a6a41648767005c3818c66d56e5123921",
+      "frames": 360,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "existing_project_video",
+      "status": "selected_ranges",
+      "previous_integrity_entry": "raw/07-refusal.mp4"
+    },
+    "gift-source.mp4": {
+      "flow_title": "Restaurant owner sharing pizza",
+      "sha256": "e098298c0ef083fabaa4b84961b0fa8c4a40f5f7d7d7da21ebacd23a78c14b2a",
+      "frames": 240,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "existing_project_video",
+      "status": "selected_ranges"
+    },
+    "reply-source.mp4": {
+      "flow_title": "Pizzeria owner giving free pizza",
+      "sha256": "223643ad78b0e7fc35f2a1628702dffab4d65fb237e2b39c701385f07c6b71a7",
+      "frames": 192,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "shot_for_this_edit",
+      "status": "rejected",
+      "prompt": "owner-reply.txt",
+      "first_frame": "references/reply-start.png",
+      "quoted_credits": 24,
+      "review": "落桌后双手出现额外披萨。"
+    },
+    "board-source.mp4": {
+      "flow_title": "Store owner holding wooden board",
+      "sha256": "094f34577ef07e6e19adf1174d6fa7e02da5a8137757d7e9bea002a155f90872",
+      "frames": 72,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "shot_for_this_edit",
+      "status": "selected_range",
+      "prompt": "board-insert.txt",
+      "first_frame": "references/board-start.png",
+      "quoted_credits": 9,
+      "review": "板与半饼同向向右，取前41帧。"
+    },
+    "reply-close-source.mp4": {
+      "flow_title": "Shopkeeper offering half food to…",
+      "sha256": "f5ef37de04e2a9a34f436229e94dd0b406623f372de0993d97391a857ac1a8ff",
+      "frames": 192,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "shot_for_this_edit",
+      "status": "selected_range",
+      "prompt": "owner-reply-close.txt",
+      "first_frame": "references/reply-close-start.png",
+      "quoted_credits": 24,
+      "review": "店主说话，母亲听完后点头。"
+    },
+    "payoff-source.mp4": {
+      "flow_title": "Boy sharing food with mother",
+      "sha256": "0548eb2d7e003f5a94c3d67b08d0948b31d2585501f354d950279af79eb76b1f",
+      "frames": 240,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "shot_for_this_edit",
+      "status": "rejected",
+      "prompt": "table-payoff.txt",
+      "first_frame": "references/table-start.png",
+      "quoted_credits": 30,
+      "review": "木板原来空的一侧冒出饼块，两个既有半饼都在。只有第21帧另作首帧。"
+    },
+    "accept-source.mp4": {
+      "flow_title": "Boy sharing food with mother",
+      "sha256": "7f0f165b15179f36049c95e2c6074fb4728ae9ebabff7168344e9db5c4ae305c",
+      "frames": 192,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "shot_for_this_edit",
+      "status": "selected_range",
+      "prompt": "accept-board.txt",
+      "first_frame": "references/accept-start.png",
+      "quoted_credits": 24,
+      "review": "孩子推有B的木板，母亲拿起并咬下，原板变空。"
+    },
+    "seating-source.mp4": {
+      "flow_title": "母亲和孩子在披萨店",
+      "sha256": "32576790a6d141db3c344de2d52be4bf873c341867e72fd6391464e352d63c04",
+      "frames": 192,
+      "fps": "24/1",
+      "size": [
+        1280,
+        720
+      ],
+      "origin": "shot_for_this_edit",
+      "status": "selected_ranges",
+      "prompt": "to-table.txt",
+      "first_frame": "references/to-table-start.png",
+      "quoted_credits": 24,
+      "review": "端起与落桌均清楚；中段木板重影，分两段取用。",
+      "last_frame": "../half-share-shoot-20261108/keyframes/family-half.png"
+    }
+  },
+  "shots": [
+    {
+      "id": "order",
+      "file": "order-source.mp4",
+      "first_frame": 8,
+      "end_frame": 222,
+      "text": "师傅，要半份。 / 好，半份十块。",
+      "review": "母亲先数钱、改口，师傅报价后收钱。柜台是一整饼、一只空盘。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/purchase-and-service.jpg"
+        ]
+      }
+    },
+    {
+      "id": "divide",
+      "file": "cut-source.mp4",
+      "first_frame": 8,
+      "end_frame": 105,
+      "text": "",
+      "review": "同一张饼沿直径分开。留住刀离开切线的动作。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/purchase-and-service.jpg"
+        ]
+      }
+    },
+    {
+      "id": "serve",
+      "file": "transfer-source.mp4",
+      "first_frame": 15,
+      "end_frame": 135,
+      "text": "",
+      "review": "右半 A 实际转到白盘，左半 B 留在带柄木板。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/purchase-and-service.jpg"
+        ]
+      }
+    },
+    {
+      "id": "collect-plate",
+      "file": "seating-source.mp4",
+      "first_frame": 6,
+      "end_frame": 28,
+      "text": "",
+      "review": "母亲双手托起白盘，木板 B 在原处。切在盘子已离台的动作上。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/seating-and-refusal.jpg"
+        ]
+      }
+    },
+    {
+      "id": "take-seat",
+      "file": "seating-source.mp4",
+      "first_frame": 45,
+      "end_frame": 133,
+      "text": "",
+      "review": "母亲将同一白盘端到相邻餐桌并放下，孩子们在桌边。柜台仍有 B。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/seating-and-refusal.jpg"
+        ]
+      }
+    },
+    {
+      "id": "first-invitation",
+      "file": "refusal-source.mp4",
+      "first_frame": 14,
+      "end_frame": 212,
+      "text": "妈妈，你也吃。 / 你们先吃，妈妈回家再吃。",
+      "review": "男孩先看母亲，母亲看盘、让饭；店主在可见、可听的相邻柜台。截在后段道具漂移之前。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/seating-and-refusal.jpg"
+        ]
+      }
+    },
+    {
+      "id": "decision",
+      "file": "gift-source.mp4",
+      "first_frame": 16,
+      "end_frame": 80,
+      "text": "",
+      "review": "听完上句后店主停擦，拿起原木板。桌上只有白盘 A。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/gift-and-reply.jpg"
+        ]
+      }
+    },
+    {
+      "id": "carry",
+      "file": "board-source.mp4",
+      "first_frame": 0,
+      "end_frame": 41,
+      "text": "",
+      "review": "托板双手在镜，木板和 B 同行，走向画右。通过手部近景跨过源片叠化。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/gift-and-reply.jpg"
+        ]
+      }
+    },
+    {
+      "id": "gift",
+      "file": "gift-source.mp4",
+      "first_frame": 112,
+      "end_frame": 236,
+      "text": "这……我们只买了半份。",
+      "review": "店主已绕出柜台，连板放下 B。母亲抬头询问，A 仍在原白盘。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/gift-and-reply.jpg"
+        ]
+      }
+    },
+    {
+      "id": "offer",
+      "file": "reply-close-source.mp4",
+      "first_frame": 2,
+      "end_frame": 153,
+      "text": "快打烊了，这半个也卖不掉。帮我吃了吧。",
+      "review": "只由店主说明。母亲等话说完才点头、垂眼，动作将注意力交回桌面。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/gift-and-reply.jpg"
+        ]
+      }
+    },
+    {
+      "id": "accept",
+      "file": "accept-source.mp4",
+      "first_frame": 0,
+      "end_frame": 179,
+      "text": "妈妈，这块给你。",
+      "review": "男孩把有 B 的木板推近；母亲拿走 B，空板和白盘 A 同框。她咬下一口后男孩才笑。",
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/acceptance.jpg"
+        ]
+      }
+    }
+  ],
+  "flow_scene_blocks": [
+    {
+      "name": "01-只买半份",
+      "first_frame": 0,
+      "end_frame": 541
+    },
+    {
+      "name": "02-让饭与赠餐",
+      "first_frame": 541,
+      "end_frame": 968
+    },
+    {
+      "name": "03-接受好意",
+      "first_frame": 968,
+      "end_frame": 1298
+    }
+  ],
+  "master_check": {
+    "frames": 1298,
+    "duration_seconds": 54.083333333333336,
+    "native_pcm_preserved": true,
+    "playback_speed": 1,
+    "preview_integrated_lufs": -23.2,
+    "preview_true_peak_dbtp": -1.7,
+    "user_review": "pending",
+    "flow_export": {
+      "frames": 1298,
+      "video_seconds": 54.089974,
+      "audio_seconds": 54.058667,
+      "sha256": "17d41ab94da7249285ac3dacf4a827af361ec5b4b44f85cc5534b16587d64f72",
+      "block_checks": [
+        {
+          "frames": [
+            0,
+            541
+          ],
+          "mean_abs_luma_difference_8bit": 0.588,
+          "worst_frame_mean_abs_difference": 1.164,
+          "audio_offset_ms": 0.0,
+          "audio_correlation": 0.9998
+        },
+        {
+          "frames": [
+            541,
+            968
+          ],
+          "mean_abs_luma_difference_8bit": 0.841,
+          "worst_frame_mean_abs_difference": 1.271,
+          "audio_offset_ms": -13.0,
+          "audio_correlation": 0.9998
+        },
+        {
+          "frames": [
+            968,
+            1298
+          ],
+          "mean_abs_luma_difference_8bit": 0.425,
+          "worst_frame_mean_abs_difference": 0.75,
+          "audio_offset_ms": -14.62,
+          "audio_correlation": 0.9831
+        }
+      ]
+    }
+  },
+  "reference_origins": {
+    "references/shopkeeper.jpg": {
+      "still": "../half-share-shoot-20261108/keyframes/payment-start.png",
+      "crop_xywh": [
+        0,
+        0,
+        640,
+        730
+      ]
+    },
+    "references/mother.jpg": {
+      "still": "../half-share-shoot-20261108/keyframes/payment-start.png",
+      "crop_xywh": [
+        839,
+        4,
+        445,
+        690
+      ]
+    },
+    "references/reply-start.png": {
+      "video": "gift-source.mp4",
+      "frame": 239,
+      "crop_xywh": [
+        104,
+        40,
+        768,
+        432
+      ]
+    },
+    "references/board-start.png": {
+      "video": "gift-source.mp4",
+      "frame": 80,
+      "crop_xywh": [
+        112,
+        239,
+        512,
+        288
+      ]
+    },
+    "references/reply-close-start.png": {
+      "video": "gift-source.mp4",
+      "frame": 239,
+      "crop_xywh": [
+        307,
+        20,
+        560,
+        314
+      ]
+    },
+    "references/table-start.png": {
+      "video": "gift-source.mp4",
+      "frame": 239,
+      "crop_xywh": [
+        478,
+        102,
+        798,
+        448
+      ]
+    },
+    "references/accept-start.png": {
+      "video": "payoff-source.mp4",
+      "frame": 21
+    },
+    "references/to-table-start.png": {
+      "video": "transfer-source.mp4",
+      "frame": 180
+    }
+  }
+}

@@ -143,4 +143,6 @@ python3 scripts/install_audio_skills.py --client codex --client antigravity --cl
 
 重做样片[《一起吃》](projects/last_batch_omni12/rebuild-20261108/story.md)为44.5秒，统一堂食，开场母子三人均在店内，唯一披萨完整移到餐桌，母亲最后坐下。[逐项审核](projects/last_batch_omni12/rebuild-20261108/review.json)与[制作证据](projects/last_batch_omni12/rebuild-20261108/production.json)保留失败小样、首尾帧试验与采用区间。该版本随后也被用户拒收：故事体量、场面衔接和表演连续性仍不足。逐镜道具检查不构成整片创作验收。
 
-按用户新确定的“买半份、让饭、老板再赠余半”的情节，新增[《剩下的半份》分镜剧本](projects/last_batch_omni12/half-share-story/screenplay.md)与[场面衔接方案](projects/last_batch_omni12/half-share-story/directing.md)。12格草图和约65秒静帧预演用于审查故事与镜头顺序，尚未对白试演或重拍成片。
+按用户新确定的“买半份、让饭、老板再赠余半”的情节，新增[《剩下的半份》分镜剧本](projects/last_batch_omni12/half-share-story/screenplay.md)与[场面衔接方案](projects/last_batch_omni12/half-share-story/directing.md)。当时的12格草图和约65秒静帧预演用于审查故事与镜头顺序。
+
+[Flow 项目库、角色与场景的实作方法](docs/flow-production-library.md)从人物动机、空间和物件来源开始写场次。2026-11-30 剪出从付款到母亲吃下第一口的 54.08 秒候选片。[《剩下的半份》制作包](projects/last_batch_omni12/half-share-flow/README.md)保留两张角色母图、实际首帧、逐条试拍与剪辑记录。
