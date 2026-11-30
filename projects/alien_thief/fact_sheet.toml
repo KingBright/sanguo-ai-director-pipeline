@@ -44,7 +44,7 @@ description = "烂柯星废墟狙击哨所（180度南向机位锁）：左卡�
 camera_left = "Kato crouching beside a massive brass tactical telescope tripod scanning the distant kiosk"
 center_foreground = "Crumbling reinforced concrete rebar bunker overlooking the neon junk alley"
 camera_right = "Xiaodai holding a flickering holographic bounty wanted board showing criminal rankings"
-interior_anchor_image = "characters/images/kato_anchor.png"
+interior_anchor_image = "references/overlook.jpg"
 banned_topology_contradictions = ["boardroom", "ancient tent"]
 
 [spatial_rooms.room_neon_kiosk]
@@ -52,7 +52,7 @@ description = "星际彩票杂货铺（180度南向机位锁）：左霓虹刮�
 camera_left = "Glowing neon scratch-off lottery ticket display case with flickering jackpots"
 center_foreground = "Holographic checkout register counter with blinking credit scanner"
 camera_right = "Puffing exhaust vent with red blinking lookout alarm horn"
-interior_anchor_image = "characters/images/ximu_anchor.png"
+interior_anchor_image = "references/kiosk.jpg"
 banned_topology_contradictions = ["boardroom", "ancient tent"]
 
 [spatial_rooms.room_bazaar_plaza]
@@ -60,7 +60,7 @@ description = "烂柯星三不管露天集市（180度南向机位锁）：左�
 camera_left = "Interstellar Civilization Award banners fluttering above rusted market stalls"
 center_foreground = "PinkWeirdo standing on a rusted metal podium with microphone and red peace sash"
 camera_right = "Crowd of quirky alien vendors and street peddlers watching skeptically"
-interior_anchor_image = "characters/images/pinkweirdo_anchor.png"
+interior_anchor_image = "references/plaza.jpg"
 banned_topology_contradictions = ["boardroom", "ancient tent"]
 
 [spatial_rooms.room_lanke_tavern]
@@ -68,7 +68,7 @@ description = "地下霓虹牌桌酒馆（180度南向机位锁）：左里贝�
 camera_left = "Libei clutching his frog-hood head in utter panic beside spilled energy mugs"
 center_foreground = "Floating magnetic card poker table with spinning holographic chips"
 camera_right = "Ximu wearing a smug grin with a fluffy white cat perched on his head playing cards with the Alliance Captain"
-interior_anchor_image = "characters/images/ximu_anchor.png"
+interior_anchor_image = "references/tavern.jpg"
 banned_topology_contradictions = ["boardroom", "ancient tent"]
 
 # ============================================================================

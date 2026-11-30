@@ -1,0 +1,195 @@
+{
+  "title": "滕王阁 · 末席也可",
+  "status": "review_candidate",
+  "fps": 24,
+  "source_frame_interval": "[first_frame,end_frame), zero-based",
+  "audio_mode": "native_joint_generation",
+  "continuity_required": true,
+  "capture": {
+    "provider": "Google Flow",
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p",
+    "date": "2026-11-30"
+  },
+  "sources": {
+    "invitation.mp4": {
+      "flow_title": "Banquet host raising glass",
+      "sha256": "e36e0c4fb2eaac8adaa91913374a0a0267ed6df47303a68f04b712e11165d323",
+      "frames": 144,
+      "fps": "24/1",
+      "start_reference": "kf_04_ws_banquet_hall.png",
+      "prompt": "镜头一，受邀。沿用输入原画的横幅构图、纸本浅赭底、勾线平涂、青蓝宾客与紫袍主人，只做克制的二维手绘动画。固定宴厅全景，江面在画左，紫袍宴主在右侧高席已举杯，他环顾满座，用自然中年男声公开说普通话：「今日为阁作序，满座皆可执笔。」宾客听见后才转头，青衣末席宾客保持安坐。江风轻响，无旁白、字幕、音乐、切镜和画风变化。"
+    },
+    "tray.mp4": {
+      "flow_title": "管事向客敬递托盘",
+      "sha256": "09ff64bd5be5e4378d1628bc30ad970c1014cfb87e1dbec971cd392b9258d156",
+      "frames": 120,
+      "fps": "24/1",
+      "start_reference": "kf_07_mcu_steward_winks.png",
+      "prompt": "管事循席。固定中近景，沿用原画赭色纸本青绿设色、清楚的墨线和江边日光，近景橄榄袍细髭管事双手托住一个黑漆盘，笔和卷纸都在盘上。面前客人微微摆手推辞。管事先看向高席，点头，双手托盘往下一席走。无人开口，只听衣料与木盘声。无字幕、音乐、切镜。"
+    },
+    "consent.mp4": {
+      "flow_title": "王勃取笔对话",
+      "sha256": "c4504ef37848b90d21e8bc0c9d3ec4cacc5fb78cfc2d9a0b6da391fbb44ec6ad",
+      "frames": 192,
+      "fps": "24/1",
+      "start_reference": "kf_06b_mcu_wangbo_listening.png",
+      "prompt": "固定青衣王勃中近景，保留原画纸本平涂墨线、临江日光。画面右侧伸入一个托着毛笔的黑漆盘，停在他的低案边。王勃先望一眼身后再抬眼向画外管事问普通话：「末席，也可？」他闭嘴等。画外年长管事答：「满座皆可。」王勃这才点头伸右手向盘。停在伸手，取笔另镜。两人不抢话，无字幕、音乐或剪切。"
+    },
+    "write.mp4": {
+      "flow_title": "王勃 writing on paper",
+      "sha256": "da9f55fef7bd655ba7c4a5a855bbb85cded8ab177afa5271fbd52a5f2ef5105e",
+      "frames": 144,
+      "fps": "24/1",
+      "start_reference": "kf_08_mcu_wangbo_intercepts.png",
+      "prompt": "固定中景，沿用原图的青衣年轻王勃、画右橄榄袍管事、临江木廊、浅赭纸本青绿设色。王勃已执唯一一支毛笔，轻声说普通话：「那我试写。」说完垂眼，把右手笔尖落在案上展开的纸上，落下第一笔墨痕。管事看一眼纸，空盘端稳。留下微风、笔锋擦纸。无字幕、音乐、切镜或墨字特写。"
+    },
+    "paper.mp4": {
+      "flow_title": "王勃铺纸绘画动画场景",
+      "sha256": "3fa1936a21be84b094588fe0b3eb7241ea92bb69919bf4de72b2a35bbd0b27c0",
+      "frames": 192,
+      "fps": "24/1",
+      "start_reference": "consent.mp4 f190",
+      "prompt": "同一青绿工笔纸本动画，连续一镜，表现铺纸占用真实时间。首帧中青衣王勃右手已拿着唯一一支毛笔，右手一直举着笔，先用自己空着的左手，把浅绿小杯沿桌面移出书写区域。管事从画右收低空盘，把一卷纸从案旁带入镜内，用手将卷纸放在桌上，沿桌面缓缓展开成末帧所示的白纸。留到纸平。构图缓慢拉到末帧的双人中景。两人全程无对白，只有杯底滑过木头、纸张展开和细微江风；无字幕、配乐和切镜。",
+      "end_reference": "kf_08_mcu_wangbo_intercepts.png"
+    }
+  },
+  "shots": [
+    {
+      "id": "invite",
+      "file": "invitation.mp4",
+      "first_frame": 12,
+      "end_frame": 139,
+      "crop": [
+        384,
+        78,
+        896,
+        504
+      ],
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/invitation.jpg"
+        ],
+        "observation": "宴主向满席说话；裁出近席人物在空座上渐显的位置。"
+      }
+    },
+    {
+      "id": "decline",
+      "file": "tray.mp4",
+      "first_frame": 4,
+      "end_frame": 91,
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/invitation.jpg"
+        ],
+        "observation": "前客抬掌、管事循席；转身后托盘仍在手。"
+      }
+    },
+    {
+      "id": "consent",
+      "file": "consent.mp4",
+      "first_frame": 2,
+      "end_frame": 191,
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/handoff.jpg"
+        ],
+        "observation": "询问、答复、左手取笔、双手交到右手依次可见。"
+      }
+    },
+    {
+      "id": "cup",
+      "file": "paper.mp4",
+      "first_frame": 3,
+      "end_frame": 87,
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/desk.jpg"
+        ],
+        "observation": "王勃保持右手执笔，空左手将杯从案中移至边缘，管事带卷纸入画。"
+      }
+    },
+    {
+      "id": "unroll",
+      "file": "paper.mp4",
+      "first_frame": 87,
+      "end_frame": 154,
+      "crop": [
+        500,
+        324,
+        704,
+        396
+      ],
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/desk.jpg"
+        ],
+        "observation": "沿同一条原片切入手部，纸卷确实展开；杯已移出此构图。"
+      }
+    },
+    {
+      "id": "reply",
+      "file": "write.mp4",
+      "first_frame": 3,
+      "end_frame": 61,
+      "crop": [
+        406,
+        64,
+        832,
+        468
+      ],
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/nib.jpg"
+        ],
+        "observation": "青衣王勃应答，管事持空盘听他讲完。"
+      }
+    },
+    {
+      "id": "stroke",
+      "file": "write.mp4",
+      "first_frame": 61,
+      "end_frame": 141,
+      "crop": [
+        500,
+        324,
+        704,
+        396
+      ],
+      "continuity": {
+        "story_causality": "pass",
+        "object_identity": "pass",
+        "actor_positions": "pass",
+        "action": "pass",
+        "evidence": [
+          "evidence/nib.jpg"
+        ],
+        "observation": "笔尖实际触纸留下第一笔，太阳、衣色、桌面方向与前镜一致。"
+      }
+    }
+  ]
+}

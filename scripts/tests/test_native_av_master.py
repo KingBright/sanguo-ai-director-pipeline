@@ -29,12 +29,26 @@ class NativePerformanceTests(unittest.TestCase):
                             '-c:v', 'libx264', '-qp', '0', '-c:a', 'pcm_f32le', str(p/'source.mov')], check=True)
             script = {'title': 'native timing', 'shots': [
                 {'id': 'a', 'file': 'source.mov', 'first_frame': 6, 'end_frame': 30},
-                {'id': 'b', 'file': 'source.mov', 'first_frame': 30, 'end_frame': 42}]}
+                {'id': 'b', 'file': 'source.mov', 'first_frame': 30, 'end_frame': 42,
+                 'crop': [16, 8, 64, 36]}]}
             report = master(script, p, p/'out')
             result, rate = sf.read(p/'out/native.wav', dtype='float32', always_2d=True)
             np.testing.assert_array_equal(result, voice[12000:84000])
             self.assertEqual(rate, 48000)
             self.assertEqual(report['verified_frames'], 36)
+            # Independent source crop at the cut. Both the framing and input frame must match.
+            pixels = ['-an', '-frames:v', '1', '-pix_fmt', 'yuv420p', '-f', 'rawvideo', '-']
+            expected = subprocess.check_output([
+                'ffmpeg', '-v', 'error', '-i', str(p/'source.mov'), '-vf',
+                r'select=eq(n\,30),colorspace=all=bt709:range=tv:format=yuv420p,'
+                'crop=64:36:16:8,scale=128:72:flags=lanczos', *pixels])
+            actual = subprocess.check_output([
+                'ffmpeg', '-v', 'error', '-i', str(p/'out/picture_01.mp4'), *pixels])
+            self.assertEqual(actual, expected)
+            script['shots'][1]['crop'] = [100, 8, 64, 36]
+            with self.assertRaisesRegex(ValueError, 'crop must fit'):
+                master(script, p, p/'invalid')
+            self.assertFalse((p/'invalid').exists())
             self.assertEqual(report['user_acceptance'], 'not_reviewed')
             self.assertTrue(all(s['audio_interval'] == s['video_interval'] for s in report['shots']))
             self.assertNotEqual(report['acceptance'], 'passed')

@@ -145,4 +145,6 @@ python3 scripts/install_audio_skills.py --client codex --client antigravity --cl
 
 按用户新确定的“买半份、让饭、老板再赠余半”的情节，新增[《剩下的半份》分镜剧本](projects/last_batch_omni12/half-share-story/screenplay.md)与[场面衔接方案](projects/last_batch_omni12/half-share-story/directing.md)。当时的12格草图和约65秒静帧预演用于审查故事与镜头顺序。
 
+[五部作品的角色、场地与新场次](docs/flow-story-design.md)收录各剧定妆、空间母图、人物权限与从触发到结果的排演本。[角色资产表](docs/flow-cast.json)可用于重建 Flow 的人物设定。
+
 [Flow 项目库、角色与场景的实作方法](docs/flow-production-library.md)从人物动机、空间和物件来源开始写场次。2026-11-30 剪出从付款到母亲吃下第一口的 54.08 秒候选片。[《剩下的半份》制作包](projects/last_batch_omni12/half-share-flow/README.md)保留两张角色母图、实际首帧、逐条试拍与剪辑记录。

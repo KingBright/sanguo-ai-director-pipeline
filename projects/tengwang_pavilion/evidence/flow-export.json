@@ -1,0 +1,52 @@
+{
+  "frames": 692,
+  "resolution": [
+    1280,
+    720
+  ],
+  "flow_streams": [
+    {
+      "codec_type": "video",
+      "duration": "28.851693",
+      "nb_frames": "692"
+    },
+    {
+      "codec_type": "audio",
+      "duration": "28.821333",
+      "nb_frames": "1351"
+    }
+  ],
+  "block_checks": [
+    {
+      "frames": [
+        0,
+        214
+      ],
+      "mean_abs_luma_difference_8bit": 0.669,
+      "worst_frame_mean_abs_difference": 1.007,
+      "audio_offset_ms": 0.0,
+      "audio_correlation": 0.9999
+    },
+    {
+      "frames": [
+        214,
+        403
+      ],
+      "mean_abs_luma_difference_8bit": 0.499,
+      "worst_frame_mean_abs_difference": 0.753,
+      "audio_offset_ms": -18.0,
+      "audio_correlation": 0.9998
+    },
+    {
+      "frames": [
+        403,
+        692
+      ],
+      "mean_abs_luma_difference_8bit": 0.709,
+      "worst_frame_mean_abs_difference": 1.064,
+      "audio_offset_ms": -3.0,
+      "audio_correlation": 0.9994
+    }
+  ],
+  "export_sha256": "b6fb87cd87d22bd6091ac5ee7a961ac7dcf7b02082ee2269bae585b721c18e4b"
+}

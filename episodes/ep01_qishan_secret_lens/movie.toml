@@ -27,14 +27,14 @@ name = "MaSu"
 tier = "supporting"
 appearance = "Proud Chinese military advisor-general Ma Su in his late 30s, sharp haughty gaze, fair skin, trimmed beard, wearing ornate silver-scale Shu Han general armor with pristine white silk battle cloak and high military crest helmet."
 voice = "charon"
-ref_image = "characters/images/zhuge_liang.jpg"
+ref_image = "characters/images/masu.jpg"
 
 [[characters]]
 name = "OfficerWang"
 tier = "supporting"
 appearance = "Veteran Shu Han general Wang Ping in his late 30s, sturdy battle-hardened face with short stubble beard, wearing weathered heavy Shu Han leather and iron lamellar armor stained with mountain rain and mud."
 voice = "fenrir"
-ref_image = "characters/images/guyuan_ancient.jpg"
+ref_image = "characters/images/wangping.jpg"
 
 # ----------------------------------------------------------------------------
 # Beat 1: 强钩子 · 暴雨急报撞帐 (90 Golden Frames = 3.75s, 17k Keyframes: [0, 51, 85])
@@ -52,7 +52,7 @@ room_id = "qishan_command_tent"
 arc_phase = "phase_4_evidence_awakening"
 acoustic_space = "ancient_battlefield"
 camera_motion = "28mm anamorphic lens, low-angle tracking push-in from rain-lashed tent entrance toward center sand table"
-ref_image = "characters/images/guyuan_ancient.jpg"
+ref_image = "characters/images/wangping.jpg"
 characters = ["OfficerWang"]
 speaker = "OfficerWang"
 line = "报！陇右八百里加急！张郃前锋已过渭水，截获魏军绝密调兵竹简！"
@@ -80,7 +80,7 @@ room_id = "qishan_command_tent"
 arc_phase = "phase_4_evidence_awakening"
 acoustic_space = "ancient_tent_interior"
 camera_motion = "50mm anamorphic lens, over-the-shoulder slow tense push-in toward Ma Su on camera-right"
-ref_image = "characters/images/zhuge_liang.jpg"
+ref_image = "characters/images/masu.jpg"
 characters = ["MaSu"]
 speaker = "MaSu"
 line = "丞相！张郃何足道哉？请即刻宣读竹简，某愿立军令状屯兵街亭！"
@@ -140,7 +140,7 @@ selected_model = "veo-quality"
 room_id = "qishan_command_tent"
 arc_phase = "phase_4_evidence_awakening"
 acoustic_space = "ancient_tent_interior"
-camera_motion = "100mm macro lens, optical rack focus from blurry bamboo ink characters to razor-sharp 2x magnification through convex lens"
+camera_motion = "100mm macro lens, optical rack focus from blurry bamboo ink characters to legible brushstrokes through the lens after the reader adjusts the distance"
 ref_image = "characters/images/guyuan_ancient_v2.jpg"
 characters = ["GuYuan"]
 speaker = "GuYuan"

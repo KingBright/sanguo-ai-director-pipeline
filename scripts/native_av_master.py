@@ -80,17 +80,27 @@ def master(manifest, raw_dir, output, music=None):
         if signature is not None and signature != (fps, size):
             raise ValueError("Mixed frame rates or sizes; choose matching source footage")
         signature = fps, size
-        prepared.append((shot, source))
+        reframing = ""
+        if "crop" in shot:
+            box = shot["crop"]  # [x, y, width, height] in source pixels
+            if not isinstance(box, list) or len(box) != 4 or any(type(v) is not int or v % 2 for v in box):
+                raise ValueError(f"{source}: crop requires four even integer coordinates and dimensions")
+            x, y, w, h = box
+            width, height = size
+            if min(x, y) < 0 or min(w, h) <= 0 or x + w > width or y + h > height or w * height != h * width:
+                raise ValueError(f"{source}: crop must fit the picture and preserve its aspect ratio")
+            reframing = f",crop={w}:{h}:{x}:{y},scale={width}:{height}:flags=lanczos"
+        prepared.append((shot, source, reframing))
     output.mkdir(parents=True)
     parts, voices, hashes, records = [], [], [], []
     cursor = 0
-    for index, (shot, source) in enumerate(prepared):
+    for index, (shot, source, reframing) in enumerate(prepared):
         first, end = shot["first_frame"], shot["end_frame"]
         start_s, end_s = first / float(fps), end / float(fps)
         segment = output / f"picture_{index:02}.mp4"
         conversion = "colorspace=all=bt709:range=tv:format=yuv420p"
         run(["ffmpeg", "-v", "error", "-i", str(source), "-vf",
-             f"{conversion},trim=start_frame={first}:end_frame={end},setpts=PTS-STARTPTS",
+             f"{conversion},trim=start_frame={first}:end_frame={end},setpts=PTS-STARTPTS{reframing}",
              "-an", "-c:v", "libx264", "-qp", "0", "-preset", "veryfast", str(segment)])
         # Decode native audio from time zero, then cut on exactly the same frame clock.
         # No silence trimming, time stretching, per-line replacement, or independent offsets.

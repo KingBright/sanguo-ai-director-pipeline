@@ -1,0 +1,150 @@
+{
+  "sanguo": [
+    {
+      "id": "GuYuan.modern",
+      "name": "三国·顾渊·校园",
+      "image": "characters/images/guyuan_modern_v2.jpg",
+      "performance": "二十一岁的学生。黑框眼镜留在脸上，晚间独处时肩膀微塌，目光在电脑与桌上的扮装物件间来回。人多时先看同伴再开口；扮演丞相时刻意放慢，回到日常语速便露出年龄。"
+    },
+    {
+      "id": "GuYuan.ancient",
+      "name": "三国·顾渊·入帐",
+      "image": "characters/images/guyuan_ancient_v2.jpg",
+      "performance": "与校园顾渊为同一人。白内袍、靛色披衣下留现代领口，黑框自用镜保持戴着。进帐在案侧等人让位，先看丞相的手和竹简，等对方点头才靠近。备用金属镜由盒中取出，扇子先放妥。"
+    },
+    {
+      "id": "ZhugeLiang",
+      "name": "三国·诸葛亮",
+      "image": "characters/images/zhugeliang_v2.jpg",
+      "performance": "四十七岁，青深色高巾、长须，肩背稳，发声平匀。读小字时先把简推远再找光，听见他人催促仍让对方说完。只有自己辨清字、用手指压住那一处，才抬头下判断。"
+    },
+    {
+      "id": "WeiYan",
+      "name": "三国·魏延",
+      "image": "characters/images/weiyan.jpg",
+      "performance": "宽肩方颌，浓黑络腮胡，枣红披衣配青铜色甲。等候时站得直，急时脚先迈半步。开口前看对方是否听见，碰到具体疑点便停下，把说清事实的机会留给来人。"
+    },
+    {
+      "id": "MaSu",
+      "name": "三国·马谡",
+      "image": "characters/images/masu.jpg",
+      "performance": "长脸、短整髭，银灰甲和米白披衣齐整。习惯先理袖再陈述，抬颏争取第一个发言。被问及自己未读过的字时嘴张开又收住，目光转向持简人。"
+    },
+    {
+      "id": "OfficerWang",
+      "name": "三国·王平",
+      "image": "characters/images/wangping.jpg",
+      "performance": "皮肤晒深、短胡茬，褐布巾和磨旧皮甲，靛色领。进屋先停在门边，手护住携带物，呼吸稳一点再讲述。说自己亲眼看见的细节，遇到越过见闻的追问就把简递给能读它的人。"
+    },
+    {
+      "id": "ZhangHe",
+      "name": "三国·张郃",
+      "image": "characters/images/zhanghe.jpg",
+      "performance": "五十余岁，灰白短髯、黑冠、暗绛披衣、乌铁色甲。独处读回报时以手指停在末行，确认后才看传话者；问句短，听答时手不再翻页。另一个营帐中的对白不会引起他的即时反应。"
+    }
+  ],
+  "reborn_coder": [
+    {
+      "id": "LinChen",
+      "name": "回档·林辰",
+      "image": "projects/reborn_coder/characters/images/linchen_anchor.png",
+      "performance": "2014年二十五岁，黑发，敞开炭灰衬衫内搭黑T。先独自核对，再去门口争取发言；等主持同意才展示报告，给听者读数字的时间。2026年同日三十七岁，回忆插镜只拍眼部、手与报告。"
+    },
+    {
+      "id": "ZhaoKun",
+      "name": "回档·赵坤",
+      "image": "projects/reborn_coder/characters/images/zhaokun_anchor.png",
+      "performance": "2014年三十二岁，背梳头发、藏青西装、浅银领带。遥控器在右手，主持时整句流畅。被指出差额时停住拇指，看大屏再看听众；需要自己说出延期决定，以保住发布负责人的信誉。"
+    }
+  ],
+  "alien_thief": [
+    {
+      "id": "Ximu.kiosk",
+      "name": "外星·西木·彩票亭",
+      "image": "projects/alien_thief/characters/images/ximu_anchor.png",
+      "performance": "绿色独眼、横向展开的粉耳、圆腹、宽松米色帽衫；黑色墨线与平涂阴影。讨价时先抬眼看对方，再露出小牙；听见不利消息时耳尖先沉。彩票属于亭内场次。"
+    },
+    {
+      "id": "Libei",
+      "name": "外星·里贝",
+      "image": "projects/alien_thief/characters/images/libei_anchor.png",
+      "performance": "瘦长紫色搭档。绿蛙帽上的眼球是帽饰，本人的两只黄眼在下面，橙风镜在额头。听到西木夸口先望向风险再望回伙伴，惊慌时抱的是蛙帽边缘。"
+    },
+    {
+      "id": "Kato.lookout",
+      "name": "外星·卡托·哨台",
+      "image": "projects/alien_thief/characters/images/kato_anchor.png",
+      "performance": "高大紫肤，向上弯的双角和厚下颌，旧背心与肩带。观察结束才放下望远镜回应妹妹。威严靠他的站姿和停顿；被问到赏金时先瞥她手里的显示板。"
+    },
+    {
+      "id": "Xiaodai",
+      "name": "外星·小黛",
+      "image": "projects/alien_thief/characters/images/xiaodai_anchor.png",
+      "performance": "紫色齐耳发、尖耳、圆镜、暗紫高领，抱青色发光板。说数字前会翻出对应条目，让哥哥也看见才下结论。话短而平，听别人找借口时只抬一边眉毛。"
+    },
+    {
+      "id": "PinkWeirdo",
+      "name": "外星·粉色怪咖",
+      "image": "projects/alien_thief/characters/images/pinkweirdo_anchor.png",
+      "performance": "粉色长颈独眼，白背心、红绶带、旧扩音筒。讲话先对远处人群，没人应声才把长脖子转向近处听众，扩音筒放下时声音回到正常大小。"
+    },
+    {
+      "id": "Ximu.wallet",
+      "name": "外星·西木·钱包街口",
+      "image": "projects/alien_thief/episodes/ep02_wallet/references/ximu-jacket.jpg",
+      "performance": "本集短小绿独眼，棕色短夹克、浅色内衫，直立耳尖。原本想买通卡托；对方停顿时误以为嫌少。解释完才发现说漏嘴，耳尖落下，交回钱包后手里空着。"
+    },
+    {
+      "id": "Kato.wallet",
+      "name": "外星·卡托·钱包街口",
+      "image": "projects/alien_thief/episodes/ep02_wallet/references/kato-coat.jpg",
+      "performance": "本集紫肤双角，旧褐长外套，空袋属于自己。先看钱包，再摸口袋，再向西木求证。最后将同一个钱包收入外套，带西木向街口离开。"
+    }
+  ],
+  "tengwang": [
+    {
+      "id": "WangBo",
+      "name": "滕阁·王勃",
+      "image": "projects/tengwang_pavilion/characters/images/wangbo.jpg",
+      "performance": "年轻宾客，青蓝圆领袍、黑软幞头，眉眼清朗、面净。坐在近江的末席，主人开口时先听，笔盘到自己桌边仍等管事确认；答应后执笔，目光转纸，语速从容。"
+    },
+    {
+      "id": "Steward",
+      "name": "滕阁·管事",
+      "image": "projects/tengwang_pavilion/characters/images/steward.jpg",
+      "performance": "瘦长脸、细黑髭、黑幞头、橄榄色长袍。双手端盘，靠近客桌时放低到可取的高度。眼睛会先找主座，口气和仪节却必须对眼前宾客周全。"
+    },
+    {
+      "id": "Governor",
+      "name": "滕阁·阎都督",
+      "image": "projects/tengwang_pavilion/characters/images/governor.jpg",
+      "performance": "宴主，灰须、黑幞头、紫袍和腰带，坐在屏风前的高席。先面向众人作公开邀请。意外的人接笔时手按椅边、身体前倾；客人已接受，自己要承担开口邀文的分量。"
+    }
+  ],
+  "half": [
+    {
+      "id": "Mother",
+      "name": "半份·母亲",
+      "image": "projects/last_batch_omni12/half-share-flow/references/mother.jpg",
+      "performance": "母亲，深棕齐下颌短发，橄榄色外套，棕色斜挎包。习惯先数钱再开口；被孩子邀请时先看盘里的分量。收到另一半时手掌先挡一下，听懂店主的理由才放下来。语气平常，避免把窘迫演成哭诉。"
+    },
+    {
+      "id": "Shopkeeper",
+      "name": "半份·店主",
+      "image": "projects/last_batch_omni12/half-share-flow/references/shopkeeper.jpg",
+      "performance": "披萨店主。灰黑短卷发，米色挽袖衬衫，砖红围裙。忙时眼睛跟着手；听见母亲让饭，擦台面的手先停一下。帮人时把话说得像顺手请人帮忙，说完低头继续收拾。"
+    },
+    {
+      "id": "Boy",
+      "name": "半份·男孩",
+      "image": "projects/last_batch_omni12/half-share-flow/references/boy.jpg",
+      "performance": "卷棕发，蓝灰色胸前锯齿纹毛衣。先看母亲空着的手才开口，第一次被婉拒后缩回手；后来桌上多了半份，再从自己面前拿一块，等妈妈接稳才松手。"
+    },
+    {
+      "id": "Girl",
+      "name": "半份·女孩",
+      "image": "projects/last_batch_omni12/half-share-flow/references/girl.jpg",
+      "performance": "棕发扎低马尾，芥末黄色针织衫。坐在哥哥右边，第一次伸手朝盘子；哥哥再次邀请时目光从他的手移向母亲，等她真的咬下一口再笑。"
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 - **机位类型**: `Establishing` | **连续性轨道**: `track_b_hard_cut` | **黄金帧长**: `90 帧 (3.75s)`
 - **摄影机焦段与运动**: `28mm anamorphic lens, low-angle tracking push-in following the mud-splattered scout bursting through the tent flap`
 - **180° 南侧空间拓扑锁**: `Camera-Left: rain-lashed tent entrance & iron brazier | Center: mud-soaked scout dropping to one knee | Camera-Right: assembled Shu generals turning in alarm`
-- **角色与表层台词 (`Scout`)**: 「报——！陇右八百里加急！张郃前锋已过渭水，截获魏军绝密调兵竹简！」
+- **角色与表层台词 (`OfficerWang`)**: 「报——！陇右八百里加急！张郃前锋已过渭水，截获魏军绝密调兵竹简！」
 - **潜台词与导演意图 (Subtext)**: *打破平庸开场，第一秒就用带血的未读绝密军报把诸葛亮推入『必须当众立即研判蝇头细字』的绝境。*
 
 ### 🎞️ 单镜内部 `17k` 逐帧关键帧拆解表 (Intra-Shot Keyframe Decomposition)
@@ -72,7 +72,7 @@
 ## Beat 4 · `sg_ep01_s04_pov_blur_to_lens_insert` — 微距铁证：失焦蝇头小楷 vs 借拨灯芯无声入画的凸透镜（全场高潮转折）
 - **机位类型**: `ECU_Insert` | **连续性轨道**: `track_b_hard_cut` | **黄金帧长**: `90 帧 (3.75s)`
 - **摄影机焦段与运动**: `100mm macro lens, extreme close-up over Zhuge Liang's optical axis onto the bamboo slips, rack focus through convex lens`
-- **180° 南侧空间拓扑锁**: `Foreground Left: Zhuge Liang's fingers holding bamboo slip | Center Optical Axis: sleek metal-rimmed convex eyeglass lens sliding smoothly between candle flame and bamboo slip | Background: sharp black ink characters`
+- **180° 南侧空间拓扑锁**: `Foreground Left: Zhuge Liang's fingers holding bamboo slip | Center Optical Axis: sleek metal-rimmed convex eyeglass lens sliding smoothly between the reader’s eyes and the bamboo slip, with the lamp to one side | Background: sharp black ink characters`
 - **角色与表层台词 (`GuYuan`)**: 「丞相，夜雨湿寒，容属下为您拨亮灯芯。」
 - **潜台词与导演意图 (Subtext)**: *顾渊绝不当众喊『丞相您老花眼戴个眼镜吧』（那会瞬间毁掉诸葛亮的统帅威严！），而是以『拨亮灯芯』为掩护，将凸透镜片精准卡在诸葛亮视线与竹简之间，既保全丞相天威，又瞬间破局！*
 
@@ -85,7 +85,7 @@
 
 ### ⏱️ 毫秒级声画包络与气闸舱时间轴 (Micro-Timeline Envelope)
 - **`[00:00.000 - 00:01.000]` (Silent_Airlock)**: Blurry double-vision bamboo characters swim under flickering oil flame. ｜ 🔊 *Foley: low tense string tremor.*
-- **`[00:01.000 - 00:02.900]` (Vocal_Climax)**: Gu Yuan's hand slides the convex lens into the optical path at frame 51; characters snap into 2x magnified focus. ｜ 🔊 *Foley: crisp metallic tick + <d>[Mandarin] Gu Yuan respectful low voice</d>.*
+- **`[00:01.000 - 00:02.900]` (Vocal_Climax)**: Gu Yuan's hand slides the convex lens into the optical path at frame 51; characters snap into legible focus through the lens. ｜ 🔊 *Foley: crisp metallic tick + <d>[Mandarin] Gu Yuan respectful low voice</d>.*
 - **`[00:02.900 - 00:03.750]` (Tail_Lock_Hold)**: Magnified ink characters ('袭取街亭水源') lock in crystal-clear focus. ｜ 🔊 *Foley: resonant guqin harmonic chord.*
 
 ---

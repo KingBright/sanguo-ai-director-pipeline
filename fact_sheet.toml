@@ -183,9 +183,9 @@ ref_image = "characters/images/zhugeliang_v2.jpg"
 [assets.characters.OfficerWang]
 immutable_face_phrase = "Veteran Shu Han logistics officer Wang Ping in his late 30s (sturdy battle-hardened Chinese face with short stubble beard and grounded resolute eyes)"
 costume_phrase = "wearing weathered heavy Shu Han leather and iron lamellar armor stained with mountain mud, sword at hip"
-ref_image = "characters/images/guyuan_ancient.jpg"
+ref_image = "characters/images/wangping.jpg"
 
 [assets.characters.MaSu]
 immutable_face_phrase = "Proud Chinese military advisor-general Ma Su in his late 30s (sharp haughty gaze, fair skin, aquiline nose, trimmed beard)"
 costume_phrase = "wearing ornate silver-scale Shu Han general armor with pristine white silk battle cloak and high military crest helmet"
-ref_image = "characters/images/zhuge_liang.jpg"
+ref_image = "characters/images/masu.jpg"

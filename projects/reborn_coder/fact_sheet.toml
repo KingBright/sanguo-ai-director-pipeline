@@ -7,7 +7,7 @@ id = "reborn_coder"
 name = "重生之我是天才程序员"
 pipeline_type = "drama_s1_s6_l1_l5"
 episode_aspect = "16:9"
-historical_anchor_year = "2014年8月15日 23:50（星海支付 v1.0 主网上线前10分钟）"
+historical_anchor_year = "2014年8月15日 23:51（零点发布前九分钟），2026年同日相隔十二年"
 production_mode = "cinematic_drama"
 style_preset = "live_action_arri"
 no_subtitles_lock = true
@@ -21,7 +21,7 @@ modern_suffix = "Contemporary realistic tech boardroom cinematography, clean nat
 negative_prompt = "3D render, CGI, anime, cartoon, plastic skin, watermark, floating subtitles, ancient armor"
 
 [director_rules]
-# L1 契诃夫之枪与细节体现律：禁止角色用直白网络爽文口水词自爆“我重生了/我是从2026年穿越回来的”，必须通过“精确背出十年后的致命后门哈希 0x7F3A 与第 412 行内存偏移”这一硬核工程师行动体现！
+# 记忆提示批次号，2014年的只读对账结果才是全席能核实的依据。
 silent_foreshadow_keywords_banned_in_dialogue = [
     "我重生了", "穿越回来", "上辈子", "前世", "老天让我重活一世"
 ]
@@ -43,26 +43,21 @@ psychological_arc_phases = [
 tts_max_rate_percent = 12
 
 [[director_rules.dialogue_visual_evidence_rules]]
-dialogue_trigger = "零叉七F三A"
-required_any_in_action = ["terminal", "monitor", "git", "hash", "23:50"]
-description = "台词提及 0x7F3A 哈希与回档时间时，画面必须展示双屏终端上的 git log 哈希或倒计时显示器细节"
+dialogue_trigger = "九分钟"
+required_any_in_action = ["23:51"]
+description = "现场日期和23:51须在工位可见。"
 
 [[director_rules.dialogue_visual_evidence_rules]]
-dialogue_trigger = "四一二"
-required_any_in_action = ["412", "red", "screen", "pointer", "hex"]
-description = "台词提及第 412 行指针偏移后门时，画面大屏必须明确展示标红的第 412 行反汇编/C++ 代码块"
-
-[director_rules.tts_pronunciation_overrides]
-"0x7F3A" = "零叉七F三A"
-"PR #409" = "四零九号代码分支"
-"v1.0" = "一点零版本"
+dialogue_trigger = "实进九十"
+required_any_in_action = ["actual 90.00"]
+description = "同时展示同一行的应入、实入与差额。"
 
 [spatial_rooms.star_sea_boardroom_2014]
-description = "2014年星海科技玻璃会议室与外侧研发工位三维坐标系（左：林辰双屏研发工位与玻璃门入口 | 中：85寸主控投屏大幕 | 右：赵坤演讲台与投资人坐席）"
-camera_left = "Lin Chen's dual-monitor workstation and the glass boardroom doorway"
-center_foreground = "85-inch 4K presentation screen displaying Git Pull Request #409 and C++ memory dump"
+description = "2014年发布夜。近左是林辰的双屏工位，中间玻璃门通往会议室，远墙单幕，赵坤在幕右，投资人面向幕。"
+camera_left = "Lin Chen's dual-monitor workstation at left, the glass boardroom door near center"
+center_foreground = "Single projection screen showing read-only reconciliation report for test batch 409 after the presenter agrees"
 camera_right = "Zhao Kun standing at the presenter podium before seated venture capital investors"
-interior_anchor_image = "characters/images/linchen_anchor.png"
+interior_anchor_image = "references/release-room.jpg"
 banned_topology_contradictions = [
     "outdoor forest",
     "ancient tent"

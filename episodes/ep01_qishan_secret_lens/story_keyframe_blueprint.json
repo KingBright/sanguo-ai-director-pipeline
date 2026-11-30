@@ -15,7 +15,7 @@
       "duration_sec": 3.75,
       "lens_and_movement": "28mm anamorphic lens, low-angle tracking push-in following the mud-splattered scout bursting through the tent flap",
       "axis_180_geography": "Camera-Left: rain-lashed tent entrance & iron brazier | Center: mud-soaked scout dropping to one knee | Camera-Right: assembled Shu generals turning in alarm",
-      "speaker": "Scout",
+      "speaker": "OfficerWang",
       "spoken_line": "报——！陇右八百里加急！张郃前锋已过渭水，截获魏军绝密调兵竹简！",
       "subtext_motivation": "打破平庸开场，第一秒就用带血的未读绝密军报把诸葛亮推入『必须当众立即研判蝇头细字』的绝境。",
       "emotion_mode": "t8mars_explosive",
@@ -227,7 +227,7 @@
       "golden_frames": 90,
       "duration_sec": 3.75,
       "lens_and_movement": "100mm macro lens, extreme close-up over Zhuge Liang's optical axis onto the bamboo slips, rack focus through convex lens",
-      "axis_180_geography": "Foreground Left: Zhuge Liang's fingers holding bamboo slip | Center Optical Axis: sleek metal-rimmed convex eyeglass lens sliding smoothly between candle flame and bamboo slip | Background: sharp black ink characters",
+      "axis_180_geography": "Foreground Left: Zhuge Liang's fingers holding bamboo slip | Center Optical Axis: sleek metal-rimmed convex eyeglass lens sliding smoothly between the reader’s eyes and the bamboo slip, with the lamp to one side | Background: sharp black ink characters",
       "speaker": "GuYuan",
       "spoken_line": "丞相，夜雨湿寒，容属下为您拨亮灯芯。",
       "subtext_motivation": "顾渊绝不当众喊『丞相您老花眼戴个眼镜吧』（那会瞬间毁掉诸葛亮的统帅威严！），而是以『拨亮灯芯』为掩护，将凸透镜片精准卡在诸葛亮视线与竹简之间，既保全丞相天威，又瞬间破局！",
@@ -278,7 +278,7 @@
         {
           "window_sec": "00:01.000 - 00:02.900",
           "phase_type": "Vocal_Climax",
-          "visual_trajectory": "Gu Yuan's hand slides the convex lens into the optical path at frame 51; characters snap into 2x magnified focus.",
+          "visual_trajectory": "Gu Yuan's hand slides the convex lens into the optical path at frame 51; characters snap into legible focus through the lens.",
           "acoustic_cue": "Foley: crisp metallic tick + <d>[Mandarin] Gu Yuan respectful low voice</d>."
         },
         {
