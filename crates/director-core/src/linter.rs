@@ -48,7 +48,7 @@ impl LintReport {
         ];
 
         if issues.is_empty() {
-            lines.push("✨ 全部镜头已 100% 通过 L1(叙事弧光/静默伏笔/禁直白说破)、L2(事实锁/时代隔离)、L3(空间建置/三维房间拓扑/声学滤波)、L4(物理焦段/台词视觉证据对齐/去文学化) 审查！".to_string());
+            lines.push("本项目分镜的已配置检查均通过。".to_string());
         } else {
             lines.push("\n发现以下需要修正的工程问题:".to_string());
             for (idx, iss) in issues.iter().enumerate() {
@@ -195,13 +195,15 @@ impl DirectorLinter {
             }
 
             // --- L1 Check 2: Mandatory Script Line / Voiceover ---
-            if line.trim().is_empty() {
+            let planned_silence = sc.dialogue_mode.as_deref() == Some("silent")
+                && sc.foley_cue.as_deref().is_some_and(|cue| !cue.trim().is_empty());
+            if line.trim().is_empty() && !planned_silence {
                 issues.push(LintIssue {
                     level: "ERROR".to_string(),
                     layer: "L1-台词与叙事锁".to_string(),
                     scene_id: sc_id.clone(),
                     message: "镜头缺少核定台词或画外音 (`line`)。".to_string(),
-                    suggestion: "在分镜配置中补充与 `script.md` 严格对齐的 `speaker` 与 `line`。"
+                    suggestion: "请补全台词；无对白段落注明 dialogue_mode = silent 并填写现场声 foley_cue。"
                         .to_string(),
                 });
             }

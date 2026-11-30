@@ -18,15 +18,15 @@ try:
 except ModuleNotFoundError:
     import tomli as tomllib
 
-from .config import BASE_DIR, RAW_CLIPS_DIR, FINAL_EPISODES_DIR, DEFAULT_ASPECT
+from .config import BASE_DIR, DEFAULT_ASPECT
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger("h3_engine")
 
 
 class H3Engine:
-    def __init__(self, model_dir: Optional[Path] = None):
-        self.base_dir = BASE_DIR
+    def __init__(self, model_dir: Optional[Path] = None, base_dir: Path = BASE_DIR):
+        self.base_dir = base_dir
         self.model_dir = model_dir or (Path(os.environ.get("H3_MODEL", "C:/Users/Liang/minimax/MiniMax-H3")))
         self.characters_dir = self.base_dir / "characters" / "images"
         self.ffmpeg_bin = shutil.which("ffmpeg") or "ffmpeg"
@@ -157,13 +157,15 @@ class H3Engine:
         dialogue_cue = ""
         if line and dialogue_mode == "lipsync":
             dialogue_cue = (
-                f"{speaker} opens his mouth and speaks clearly in natural Mandarin Chinese directly on camera "
+                f"{speaker} speaks clearly in natural Mandarin Chinese directly on camera "
                 f"with expressive, accurately synchronized lip movements: <d>{line}</d>"
             )
 
         # L3 Acoustic Space Mapping (prevents loud outdoor storm sounds inside closed indoor rooms)
         audio_cue = ""
-        if acoustic_space == "convention_hall_bustling":
+        if scene.get("foley_cue"):
+            audio_cue = "Sound: " + scene["foley_cue"]
+        elif acoustic_space == "convention_hall_bustling":
             if dialogue_cue:
                 audio_cue = "Sound: clear natural Mandarin male speech in the foreground with synchronized lip movements, accompanied by lively indoor anime convention hall ambiance, DSLR camera shutter clicks, and warm crowd chatter."
             else:
@@ -192,7 +194,7 @@ class H3Engine:
         # L2 & S5 Layer Separation (never mix ancient costume suffix into modern scenes)
         scene_id = scene.get("id", "").lower()
         suffix = global_style.get("suffix", "")
-        if any(k in scene_id for k in ("modern", "dorm", "study", "cosplay", "pack", "rain_exterior", "crash", "convention")):
+        if not suffix and any(k in scene_id for k in ("modern", "dorm", "study", "cosplay", "pack", "rain_exterior", "crash", "convention")):
             suffix = (
                 "Shot on ARRI Alexa 65 with Panavision anamorphic lens, live-action cinematic realism "
                 "blended with Rembrandt classical oil-painting chiaroscuro lighting, real human skin micro-texture, "
@@ -228,7 +230,7 @@ class H3Engine:
             data = tomllib.load(f)
 
         project_title = data.get("title", manifest_path.stem)
-        target_out_dir = out_dir or Path(data.get("output_dir", RAW_CLIPS_DIR / manifest_path.stem))
+        target_out_dir = out_dir or self.base_dir / data.get("output_dir", f"output/raw_clips/{manifest_path.stem}")
         target_out_dir.mkdir(parents=True, exist_ok=True)
 
         global_style = data.get("style", {})
@@ -307,7 +309,8 @@ class H3Engine:
 
         # 4. Stitching into final episode
         if stitch and generated_clips and not dry_run:
-            final_ep_path = FINAL_EPISODES_DIR / f"{manifest_path.parent.name}.mp4"
+            final_ep_path = self.base_dir / "output" / "final_episodes" / f"{manifest_path.parent.name}.mp4"
+            final_ep_path.parent.mkdir(parents=True, exist_ok=True)
             print(f"\n🎞️ 正在使用 FFmpeg 缝合所有分镜片段至成片: {final_ep_path}")
             self.stitch_clips(generated_clips, final_ep_path)
 

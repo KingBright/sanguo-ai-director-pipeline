@@ -1,0 +1,123 @@
+{
+  "production": "reborn_coder",
+  "edition": "2026-11-30",
+  "assets": [
+    {
+      "file": "sets/master.jpg",
+      "role": "本片双人定妆及主场地的母图",
+      "native_title": "Mother and son in studio",
+      "parents": [],
+      "method": "flow_text_to_image",
+      "prompt": "原创真人家庭电影剧照，2010年前后县城小照相馆。双人中全景，在照相机侧后方看向灰蓝色布背景。左边站着二十六岁的年轻男程序员纪南，窄长额、厚黑眉、有白色缝线的深靛牛仔衬衫、浅卡其裤，工整偏分发型，手边是三脚架上的旧数码相机、笨重的本地电脑以及一只实体有线快门按钮。右边是其五十二岁母亲袁岚，方圆脸、细眼、微卷短发、暗梅红毛衣和米色短围裙，刚搬来第二把木椅，手扶椅背，中间已摆第一把木椅。两椅并排，背景上有朴素的固定摄影棚灯光，窗外清早微白；桌边预先卷好的深色长快门线可见。人物互望能看见脸，机身不要挡住面孔。怀旧彩色负片，柔和米黄和褪蓝，皮肤真实，绝不赛博。写实35mm，无字体、无日期大字、无拼版。",
+      "original_sha256": "97d43f188a46bb948cd41d235a2e55af81c12137ba2ad2c2e8ac6f752ed81462",
+      "sha256": "1868544eeea16ac011b3d33d967d863bc0bac1d7fbddc02e965ca4abfaef8d6c",
+      "original_size": [
+        1376,
+        768
+      ]
+    },
+    {
+      "file": "sets/old-print.jpg",
+      "role": "旧结果。母亲身旁有一张空椅。",
+      "native_title": "Hands holding old family photograph",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "根据提供的新作照相馆参考图，使用画右梅色毛衣短发母亲的同一面孔和同一蓝灰布景，做一幅故事中的实物道具特写。2026年，儿子年长的手拿着一张2010年家用相纸。照片里只有母亲一人端坐在画面右边的木椅，左边第二把有靠背的木椅完全空着，两把椅子均清楚。相纸平放旧工作台，有清晰白边和一处弯角，真实的冲印反差与窗光。整张图主体是一张照片，画外没有别的相纸、合照、文字或日期戳，没有男演员出现在照片里。横片实拍，无文字。",
+      "original_sha256": "f04450f0375855aee90f89f5c17e9d5c73388dca42edf1f82e36b7b74765d381",
+      "sha256": "626c52f2cb7a366a136d0a4aa9d10623c1fc5b0c105aa4a24805cc01b370aea0"
+    },
+    {
+      "file": "sets/new-print.jpg",
+      "role": "改写后的冲印结果。左边儿子、右边母亲都在椅上，线控在母亲手中。",
+      "native_title": "Mother and son posing photo",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "道具组拍摄，一张从抽屉里取出的白边纸质冲印照片，占画面四分之三。用参考图中两位演员和同一座县城照相馆的蓝灰背景，照片由店里那架相机正对两把同样的木椅拍摄：画左深蓝衬衣年轻儿子，画右梅色毛衣卡其围裙短发母亲，两人已经在两张椅子上坐稳，肩膀挨着，脸正对相机，有一点憋不住的笑意。母亲膝上握着有线快门，儿子手放在自己膝上。照片里恰好这两个人。相纸的一处旧白边向上轻轻翘起，斜放在2026年同一间旧店的磨木台面，年长者只露持相纸的手。相纸表面略退色，无字、无日期戳，不拼图，没有第三张椅子。",
+      "original_sha256": "6cbd7a995ae78eec0b9435aa99752959a324e628e6c2ec212011ae7dd6ed106d",
+      "sha256": "6003a19e7ab6a793bc7cc3c7ae75341e25ee76464b7d9eb37ea1aed1e0ec7911"
+    },
+    {
+      "file": "characters/images/JiNan.jpg",
+      "role": "纪南定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        240,
+        23,
+        290,
+        375
+      ],
+      "sha256": "86ab00723b7855525c088049b00a2bef3c3468d8f06c9eac4d05ca01b17d6da2",
+      "native_character_reopened": true
+    },
+    {
+      "file": "characters/images/YuanLan.jpg",
+      "role": "袁岚定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        935,
+        112,
+        282,
+        362
+      ],
+      "sha256": "69b26ca571a78c36412abfe26e5ebdd6a8f7c9a31beaa7175aff0434a8121e7a",
+      "native_character_reopened": true
+    },
+    {
+      "file": "episodes/ep01_second_chair/rehearsal.mp4",
+      "role": "关键动作试演，非全片",
+      "method": "flow_frame_to_video_native_audio",
+      "native_title": "Son and mother taking photograph",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "prompt": "八秒县城家庭剧情。一镜到底，原图两把木椅、相机和有线遥控，从桌到母亲的线在画面内。深蓝衬衣儿子把桌上有线按钮轻轻放进暗梅色母亲的掌心。她挨着在右椅坐下，儿子赶忙在左椅落座，肩膀靠她，表情松下来。母亲刻意等两个人都坐稳才按下自己手中按钮，响一次快门。中途没有其他快门或数秒，无对白，无旁白、字幕、音乐。正侧双人，取景保留两张脸、两把椅子、母亲手，机位不切。",
+      "sha256": "1519fb53f0f65626286edb3e1c0eb538111f5f2a8ffd0cad918f48800f998e80",
+      "original_sha256": "05b785839b4b5aff95b9219cfbcf6e07d3e40c4a7617f20e71821efa48db76c5",
+      "native_stream_sha256": {
+        "video": "2561f1777f0a2ce8fcd60e9d3d5329f3a4aa7e52d6fd6ebd1de54d2a069f3d07",
+        "audio": "214ae50edea15060e7c1cd193a87e87a055c0219f26d0431c42fc3538bccf13f"
+      },
+      "technical": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "192"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "nb_frames": "377"
+          }
+        ],
+        "format": {
+          "duration": "8.042667"
+        }
+      }
+    }
+  ]
+}

@@ -1,74 +1,66 @@
-# ============================================================================
-# 《重生之我是天才程序员》产线事实表 (Production Line Fact Sheet - L1~L5 & 17k 架构)
-# ============================================================================
-
 [project]
 id = "reborn_coder"
-name = "重生之我是天才程序员"
-pipeline_type = "drama_s1_s6_l1_l5"
+name = "程序员重生 · 第二把椅子"
+pipeline_type = "story"
 episode_aspect = "16:9"
-historical_anchor_year = "2014年8月15日 23:51（零点发布前九分钟），2026年同日相隔十二年"
+style_preset = "authored"
 production_mode = "cinematic_drama"
-style_preset = "live_action_arri"
-no_subtitles_lock = true
 
 [style_lock]
-camera_base = "Shot on ARRI Alexa 65 with Panavision Primo 70mm anamorphic lens, shallow depth of field"
-lighting_base = "Fincher-style high-contrast cyber-thriller teal-and-amber lighting, crisp monitor reflections on skin, deep obsidian shadows"
-film_stock = "35mm Kodak Vision3 500T 5219 film grain, 8k raw footage"
-global_suffix = "Shot on ARRI Alexa 65 with Panavision anamorphic lens, photorealistic live-action tech thriller cinema, high-contrast teal-and-amber lighting, real human skin micro-texture, 35mm Kodak Vision3 500T film grain."
-modern_suffix = "Contemporary realistic tech boardroom cinematography, clean natural skin texture, crisp terminal code reflections. Clean video without any subtitles or text."
-negative_prompt = "3D render, CGI, anime, cartoon, plastic skin, watermark, floating subtitles, ancient armor"
+camera_base = "县城照相馆 · 自助拍摄位，双人平视，主光与视轴以场地记录为准。"
+lighting_base = "玻璃窗自然白，梅色衣服是暖点。听得见线圈擦过桌沿、椅脚短促摩擦与单次快门。"
+global_suffix = "县城照相馆彩色负片。褪蓝背景、浅奶油窗光和暗梅红针织衫。"
+negative_prompt = "禁止画内生成字幕、台标和示意箭头。"
 
 [director_rules]
-# 记忆提示批次号，2014年的只读对账结果才是全席能核实的依据。
-silent_foreshadow_keywords_banned_in_dialogue = [
-    "我重生了", "穿越回来", "上辈子", "前世", "老天让我重活一世"
-]
-always_banned_explicit_medical_terms_in_dialogue = [
-    "我重生了", "上辈子"
-]
+psychological_arc_phases = ["return", "repeat", "ask", "give_control", "print"]
 
-banned_literary_vagueness_in_action = [
-    "内心涌起", "意识到真相", "史诗感", "高级感", "宿命感", "酷炫", "炸裂", "心想", "仿佛看到",
-    "inner bitterness", "realizes the", "feels a sense of", "thinks in his heart", "epic vibe"
-]
+[spatial_rooms.photo_shop]
+description = "县城照相馆 · 自助拍摄位"
+camera_left = "左前是接相机的电脑桌，桌边可见盘好的有线遥控；相机架在桌与座位之间。"
+center_foreground = "蓝灰旧布景下两张木椅并排；相机镜头面对椅子，影片机位斜对这根拍摄轴。"
+camera_right = "袁岚站在画右扶椅。墙边存旧照，布景中间足以容纳两个肩膀。"
+interior_anchor_image = "sets/master.jpg"
 
-psychological_arc_phases = [
-    "P1_Hook_Tension",
-    "P2_Escalation",
-    "P3_Climax_Turn",
-    "P4_Resolution",
-]
-tts_max_rate_percent = 12
+[acoustic_spaces.photo_shop]
+description = "玻璃窗自然白，梅色衣服是暖点。听得见线圈擦过桌沿、椅脚短促摩擦与单次快门。"
+h3_audio_cue = "玻璃窗自然白，梅色衣服是暖点。听得见线圈擦过桌沿、椅脚短促摩擦与单次快门。"
+ffmpeg_bg_filter = "anull"
 
-[[director_rules.dialogue_visual_evidence_rules]]
-dialogue_trigger = "九分钟"
-required_any_in_action = ["23:51"]
-description = "现场日期和23:51须在工位可见。"
+[spatial_rooms.old_print]
+description = "旧店 · 2026 年冲印桌"
+center_foreground = "桌面斜光里只容胶套和相纸，照片里可见两把椅子。"
+interior_anchor_image = "sets/old-print.jpg"
 
-[[director_rules.dialogue_visual_evidence_rules]]
-dialogue_trigger = "实进九十"
-required_any_in_action = ["actual 90.00"]
-description = "同时展示同一行的应入、实入与差额。"
+[acoustic_spaces.old_print]
+description = "没有电脑运行声，只有胶套摩擦。"
+h3_audio_cue = "没有电脑运行声，只有胶套摩擦。"
+ffmpeg_bg_filter = "anull"
 
-[spatial_rooms.star_sea_boardroom_2014]
-description = "2014年发布夜。近左是林辰的双屏工位，中间玻璃门通往会议室，远墙单幕，赵坤在幕右，投资人面向幕。"
-camera_left = "Lin Chen's dual-monitor workstation at left, the glass boardroom door near center"
-center_foreground = "Single projection screen showing read-only reconciliation report for test batch 409 after the presenter agrees"
-camera_right = "Zhao Kun standing at the presenter podium before seated venture capital investors"
-interior_anchor_image = "references/release-room.jpg"
-banned_topology_contradictions = [
-    "outdoor forest",
-    "ancient tent"
-]
+[continuity_props."有线遥控"]
+name = "有线遥控"
+category = "prop"
+description = "先在桌边盘着。定时档不接受椅上择时，切线控单次档后移动到母亲掌心。"
 
-[acoustic_spaces.exterior_open]
-description = "室外科技园夜雨与城市环境声场"
-ffmpeg_bg_filter = "volume=0.30"
-h3_audio_cue = "Sound: night tech park exterior ambiance, distant city traffic and rain."
+[continuity_props."木椅"]
+name = "木椅"
+category = "prop"
+description = "一人一椅，两把的椅背旧漆可辨。从旧照片的空椅到新照片的双人。"
 
-[acoustic_spaces.interior_room]
-description = "室内机房与玻璃会议室声场（420Hz 低通滤波环境空调底噪，凸显机械键盘敲击声与投影切换音）"
-ffmpeg_bg_filter = "lowpass=f=480,volume=0.18"
-h3_audio_cue = "Sound: quiet nocturnal tech office room tone, subtle server hum, crisp mechanical keyboard switches."
+[[master_stages]]
+id = "photo_shop"
+name = "县城照相馆 · 自助拍摄位"
+description = "左前是接相机的电脑桌，桌边可见盘好的有线遥控；相机架在桌与座位之间。 蓝灰旧布景下两张木椅并排；相机镜头面对椅子，影片机位斜对这根拍摄轴。 袁岚站在画右扶椅。墙边存旧照，布景中间足以容纳两个肩膀。"
+axis_lock = "现代与过去都在原址。开篇用冲印出的单人试照和两把木椅交代重来的时刻；不用演员扮老。人物从桌到椅子必须经过一段真实距离。有线遥控只跨过这段距离，不能自动把人拍进来。"
+
+[master_stages.slots.JiNan]
+x_slot = 0.3
+z_depth = 0.55
+facing = "screen_right"
+initial_props = "走线从桌侧松出，给母亲的一体线控始终连着机身，摄影机不移轴。"
+
+[master_stages.slots.YuanLan]
+x_slot = 0.72
+z_depth = 0.55
+facing = "screen_left"
+initial_props = "她在画右，不挪相机，不靠奇迹了解未来。新相纸里的两人就是椅子上的两人。"

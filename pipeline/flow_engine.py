@@ -13,8 +13,9 @@ logger = logging.getLogger("flow_engine")
 
 
 class FlowEngine:
-    def __init__(self, gflow_bin: str = "gflow"):
+    def __init__(self, gflow_bin: str = "gflow", project_dir: Optional[Path] = None):
         self.gflow_bin = gflow_bin
+        self.project_dir = project_dir
 
     def _get_env(self) -> dict:
         env = os.environ.copy()
@@ -37,6 +38,7 @@ class FlowEngine:
             check=check,
             encoding="utf-8",
             errors="replace",
+            cwd=self.project_dir,
             env=self._get_env()
         )
 
@@ -123,7 +125,8 @@ class FlowEngine:
         """Trigger interactive browser login (opens browser for Google account)."""
         logger.info(f"Opening interactive Google login (strategy={browser})...")
         cmd = [self.gflow_bin, "auth", "login", "--browser", browser]
-        return subprocess.call(cmd, env=self._get_env())
+        return subprocess.call(cmd, cwd=self.project_dir,
+            env=self._get_env())
 
     def run_movie_project(
         self,

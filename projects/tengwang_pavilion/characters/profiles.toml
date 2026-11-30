@@ -1,0 +1,23 @@
+[[characters]]
+name = "WangBo"
+tier = "protagonist"
+appearance = "二十余岁。窄长面骨，眉梢稍垂，眼下有舟车劳顿的暗影，淡短髭。栗色旧袍，墨色小幅头巾，腰带压出旧折痕。湿鞋与苇席卷随人走。"
+voice = "青年中低音，略带旅途疲惫。问工钱时坦然，读父信里两个字时轻、慢，给对方听清。"
+ref_image = "characters/images/WangBo.jpg"
+costume_version = "first_production"
+display_name = "王勃"
+objective = "赶在入冬前往父亲处去；他也真的需要一张干床。受邀教书使他第一次有理由把这趟行程推迟。"
+performance = "起先以手掌试榻，鞋朝着门；一听有教职才低头解带。他说到父亲把目光留在手上，系好最后一扣才抬眼。"
+continuity = "手上只有一条宽布带；坐定时铺席只到榻沿，动身后席卷由他自己携带。"
+
+[[characters]]
+name = "LuHeng"
+tier = "protagonist"
+appearance = "四十七岁。方额，细长身量，鬓须有灰，指节上有常年搬桌凳的硬茧。洗淡的灰橄榄色窄袖麻袍、灰布头巾，衣身整洁，裾边有院泥，鞋留在门边一侧。"
+voice = "声音有沙，末字落地。报待遇像算账，问家里的事轻一个声阶。"
+ref_image = "characters/images/LuHeng.jpg"
+costume_version = "first_production"
+display_name = "卢衡"
+objective = "给十一名孩子找一位能从开蒙教过岁除的先生。上一个中途走了，孩子们刚认熟人。愿意给旅人住处与每月束脩。"
+performance = "用脚推稳榻脚才开口留人；谈到孩子时逐一按手指。明白答案后侧身给王勃让门，不再加价。"
+continuity = "他只动榻脚和门，席带属于旅人；始终在通院门侧。"

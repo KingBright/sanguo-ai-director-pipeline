@@ -1,0 +1,166 @@
+schema_version = 1
+title = "门里量的"
+project = "sanguo"
+output_dir = "output/raw_clips/ep01_inside_mark"
+
+[style]
+look = "阴天陇地的灰绿和粗泥。现代工装只用在穿越者身上，门内地面是量身的基准。"
+suffix = "阴天陇地的灰绿和粗泥。现代工装只用在穿越者身上，门内地面是量身的基准。"
+aspect = "16:9"
+
+[[characters]]
+name = "JiHeng"
+tier = "protagonist"
+appearance = "三十三岁，现代展陈木工。窄脸，短茬头发，鼻梁晒出浅印，指甲边有木粉。水洗墨绿棉工装、灰长裤，同一件衣服穿过门槛，身上没有通讯设备。"
+voice = "说话很省，习惯先做再问。第二次说话比第一次轻。"
+ref_image = "characters/images/JiHeng.jpg"
+costume_version = "first_production"
+display_name = "季衡"
+objective = "试装博物馆的居民门框时来到西县。他想赶在董禾离家前，替她把旧刻度完整抄走。"
+performance = "喜欢用脚试水平；量错后下意识想解释，看到人家的光脚印就闭口，把炭交回去。"
+continuity = "执杖时先左手扶上端，右手留给董禾划线。进门后两脚着地不再跨界。"
+
+[[characters]]
+name = "DongHe"
+tier = "protagonist"
+appearance = "十九岁，西县人。面颊宽，眼睛眯起来量直线，脖颈晒成暖色，长发在颈后盘牢。灰褐交领短襦，土红布裙，绑带打在身侧。一件已装满的布包贴脚放。"
+voice = "清亮，平时说话快，纠正地面时放慢，给对方留挪脚的时间。"
+ref_image = "characters/images/DongHe.jpg"
+costume_version = "first_production"
+display_name = "董禾"
+objective = "七岁的弟弟已由邻人领到队前；她答应把去年的身高一并带走。赶路带不动门柱。"
+performance = "紧张时揉指上的炭末。她只纠正位置一次，随后自己接过杖划线，对回家后的用法有最后决定权。"
+continuity = "三道炭痕从低到高；作记时先比齐旧线再落炭。末尾她掌杖。"
+
+[[scenes]]
+id = "other_side"
+arc_phase = "arrival"
+era = "modern"
+room_id = "gallery"
+acoustic_space = "gallery"
+action = "展厅合灯。季衡把展陈门框推入底槽，手套上粘了一撮土；轻敲的声音从门框另一侧接上。摘下手套时，门后已是白日，自己仍穿墨绿工装。"
+characters = ["JiHeng"]
+props = ["展陈门框", "白手套"]
+camera_motion = "65mm，微距同形切，先见木纹再见手套。"
+aspect = "16:9"
+duration = 6
+ref_image = "sets/gallery.jpg"
+framing = "detail"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "闭馆提示音收尾，木柱两声闷响连过切点。"
+
+[[scenes]]
+id = "her_three_lines"
+arc_phase = "arrival"
+era = "ancient"
+room_id = "inside_door"
+acoustic_space = "inside_door"
+action = "董禾已把包挎起，又蹲回柱子前。季衡腾开门让她；她却把包放回地上，用拇指沿旧炭痕从低数到高。"
+characters = ["JiHeng", "DongHe"]
+props = ["旧门柱", "布包", "三道旧炭线"]
+camera_motion = "35mm，室内全景，门槛脚下一并入画。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "DongHe"
+line = "我弟七岁。这三年，都是在这儿画的。"
+foley_cue = "远处车轴一响，两人的动静更近。"
+
+[[scenes]]
+id = "keep_a_promise"
+arc_phase = "need"
+era = "ancient"
+room_id = "inside_door"
+acoustic_space = "inside_door"
+action = "季衡看门柱与屋梁连在一起。董禾往门外望，衣摆被风掀一下；她把门边的行杖拿起来。"
+characters = ["JiHeng", "DongHe"]
+props = ["旧门柱", "布包", "行杖"]
+camera_motion = "50mm，布包、柱和董禾侧脸同框。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "DongHe"
+line = "他跟邻家先走了。临走还问，到汉中还能接着量吗？"
+foley_cue = "一架车越走越远。"
+
+[[scenes]]
+id = "copy_at_threshold"
+arc_phase = "try"
+era = "ancient"
+room_id = "inside_door"
+acoustic_space = "inside_door"
+action = "季衡接过行杖抵在高出的门槛上，与柱平行，用手指比最高一条。董禾刚举起木炭就看到他的起点，拦住他的手。"
+characters = ["JiHeng", "DongHe"]
+props = ["行杖", "三道旧炭线", "门槛", "木炭"]
+camera_motion = "40mm，后退半步的全身双人，杖脚不能出框。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/on-the-sill.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "JiHeng"
+line = "把线过到杖上。往后在哪儿，都能量。"
+foley_cue = "杖底敲木是实音。"
+
+[[scenes]]
+id = "inside_floor"
+arc_phase = "correction"
+era = "ancient"
+room_id = "inside_door"
+acoustic_space = "inside_door"
+action = "董禾用自己的鞋尖点那块低平的土地。季衡才看到柱脚的两个浅脚窝，把杖从门槛提下，杖底下沉一截。"
+characters = ["JiHeng", "DongHe"]
+props = ["行杖", "门槛"]
+camera_motion = "45mm，低机位，保留门槛上沿和屋内地面。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/on-the-sill.jpg"
+framing = "detail"
+dialogue_mode = "lipsync"
+speaker = "DongHe"
+line = "门里量的。他可没站在门槛上。"
+foley_cue = "第二下杖底敲的是土，只有闷声。"
+
+[[scenes]]
+id = "three_marks"
+arc_phase = "correction"
+era = "ancient"
+room_id = "inside_door"
+acoustic_space = "inside_door"
+action = "董禾自己接过木炭，一边比，一边在杖上从低到高划三条。季衡扶直杖；她把最后一线对回柱上的原线，点头。"
+characters = ["JiHeng", "DongHe"]
+props = ["行杖", "三道旧炭线", "木炭"]
+camera_motion = "55mm，正侧中景，缓缓沿杖从底到顶。"
+aspect = "16:9"
+duration = 9
+ref_image = "sets/on-the-floor.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "DongHe"
+line = "等他再蹿一点儿，第四道叫他自己画。"
+foley_cue = "三次擦炭，最后一次留一点余响。"
+
+[[scenes]]
+id = "carry_out"
+arc_phase = "leave"
+era = "ancient"
+room_id = "inside_door"
+acoustic_space = "inside_door"
+action = "董禾掂起包，用布条把杖与包并牢，露出上方三道线。季衡留手替她扶正门扇。门柱仍在原处，杖随她出门。"
+characters = ["JiHeng", "DongHe"]
+props = ["行杖", "布包", "旧门柱"]
+camera_motion = "35mm，回到门内机位，两人向门外退场。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "JiHeng"
+line = "好了，走吧。"
+foley_cue = "布结收紧，杖点门外的土。"

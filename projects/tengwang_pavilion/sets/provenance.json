@@ -1,0 +1,120 @@
+{
+  "production": "tengwang_pavilion",
+  "edition": "2026-11-30",
+  "assets": [
+    {
+      "file": "sets/master.jpg",
+      "role": "本片双人定妆及主场地的母图",
+      "native_title": "Two men in historical room",
+      "parents": [],
+      "method": "flow_text_to_image",
+      "prompt": "一张原创真人古装剧情片剧照，公元七世纪洪州，临江乡塾接待旅人的一间非常朴素的小厢房。双人中全景，腰平35mm，不同职业和年龄的两个成年男子，各占一边且面孔可清楚辨认。画左，王勃，二十多岁的江路旅人，细长面骨、眉尾下垂、微黑眼圈、唇上淡短髭，素布小头巾，栗褐色旧圆领袍，粗麻束带和草履。他坐在矮木榻边，自己的褪色苇席卷搁在脚边，双手刚解开布带。画右，四十七岁的私塾馆主卢衡，高瘦、方额、髭须有灰，一件洗成浅石灰色的窄袖麻袍，眼睛看着旅人的湿鞋，没有官服。榻在左侧白灰墙下，矮窗在榻后望见一线江水，右侧门口通向泥院。暮秋日光由窗侧斜入，墙上留一条水光。粗麻、旧木、泥灰真实，银灰阴影，余晖为淡铜色，细颗粒胶片。克制的实景表演，两人大小自然，完整手部清晰。室内没有高座、宴客、案几、笔、纸卷，没有碑文或任何文字，不拼版。",
+      "original_sha256": "1b60a13f83953a0c92cef243bb8a8fc095cd89a359b20bab90cb7b569bfda28e",
+      "sha256": "93a48a1a5841b16abaff88605b3561f9ede4fdc08172d57c6a70761cf12f81e2",
+      "original_size": [
+        1376,
+        768
+      ]
+    },
+    {
+      "file": "sets/open-mat.jpg",
+      "role": "决定去留之前，席面有一半平展。",
+      "native_title": "Two actors preparing for scene",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "用绑定的这张《一冬》新剧照的同一房间、完全相同两位演员、栗袍与暗橄榄麻袍、同一晚光。镜头略靠近，让两人的上半身及榻面同框。正拍故事中段的起始状态：年轻人左侧坐着，自己的一整张褪色柔软苇席已经解开至少一半，浅色平坦的苇面大幅铺在矮榻上、压在右掌下，团起来的小小一端在他膝旁，宽布带张开成一根直带从膝旁垂落。动作还没开始。老馆主画右坐凳，看着他。榻下有一对鞋，不要在地上生出第二卷草席、不要在同一张图里重复道具。干净单幅中景，同一对新演员与脸，真手真麻衣。",
+      "original_sha256": "911b0e1ea934d038abf0b76e7bc5c22377f3488de3e4600f9e407979a201254a",
+      "sha256": "b3ab6cd09655d1ee95cac5bccde21e675d59c698bbbc527978d57ffdce7a2557"
+    },
+    {
+      "file": "sets/rolled-mat.jpg",
+      "role": "现场动作的结束状态，供接戏。",
+      "method": "frame_at_7.6s",
+      "parents": [
+        "episodes/ep01_one_winter/rehearsal.mp4"
+      ],
+      "sha256": "979e0a0f48c85ab8eb644fcbcedd30d560358e8f691488298b44b3ef3440e8b6"
+    },
+    {
+      "file": "characters/images/WangBo.jpg",
+      "role": "王勃定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        275,
+        62,
+        310,
+        395
+      ],
+      "sha256": "5021a4a6ebfd02b99bc2c4ad4d5e85aa18f633c1415b0f6d95eed9fde829cee8",
+      "native_character_reopened": true
+    },
+    {
+      "file": "characters/images/LuHeng.jpg",
+      "role": "卢衡定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        809,
+        57,
+        320,
+        398
+      ],
+      "sha256": "6c40a38934f0f09b4ba117bed2d4b418377fcdc94e516f7ad104ce829affb900",
+      "native_character_reopened": true
+    },
+    {
+      "file": "episodes/ep01_one_winter/rehearsal.mp4",
+      "role": "关键动作试演，非全片",
+      "method": "flow_frame_to_video_native_audio",
+      "native_title": "Two men rolling reed mat",
+      "parents": [
+        "sets/open-mat.jpg"
+      ],
+      "prompt": "王勃斜坐画左棕衣，卢衡画右灰绿衣，仍是这处房间。八秒单镜，上半身和席子的宽度始终在画内。开头桌面形状的东西是一张半铺开的柔软苇席，王勃用手把平展部分从外向内卷到同一根圆卷上，宽布带绕这一卷收紧。他对右边老人开口，以克制的普通话只说：‘您今晚就回他吧。’老人全程沉默，注视卷起的席面，末尾将身体稍稍侧开门道。要看得到平席逐渐消失成一卷、同一根长带由松到紧。原生环境音、苇条摩擦，镜头一直不切，无配乐，无字幕，无其他说话人。",
+      "sha256": "d95833316af73bf632152873f773ffcf6b97c0317716d2dac8174a6eb951f669",
+      "original_sha256": "ffa522bebc4ab67f4914a758aeee4e2f9cc8d39d4846cefaaf334419c5c41254",
+      "native_stream_sha256": {
+        "video": "e7c54c33f018ea324c43135b14affe36c2097cf387cd1ca6ca4745af6b9c852a",
+        "audio": "349af09187c9271cef9babae65cfa15e9104dfc449eff01244e85060b22ad393"
+      },
+      "technical": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "192"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "nb_frames": "377"
+          }
+        ],
+        "format": {
+          "duration": "8.042667"
+        }
+      }
+    }
+  ]
+}

@@ -1,151 +1,56 @@
-# ============================================================================
-# 《外星小偷：烂柯星刮刮乐大劫案》产线事实表 (Production Line Fact Sheet - L1~L5)
-# ============================================================================
-
 [project]
 id = "alien_thief"
-name = "外星小偷：宇宙头号通缉犯"
-pipeline_type = "comedy_s1_s6_l1_l5"
+name = "外星小偷 · 影子替谁谢幕"
+pipeline_type = "story"
 episode_aspect = "16:9"
-historical_anchor_year = "星历7042年 烂柯星三不管黑市（星际刮刮乐开奖日）"
-production_mode = "2d_cyber_comic"
-style_preset = "rick_morty_cel_comic"
-no_subtitles_lock = true
+style_preset = "authored"
+production_mode = "storytime_animation"
 
 [style_lock]
-camera_base = "2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines, vibrant cel-shaded flat colors with gritty cyberpunk wasteland textures, expressive oversized eyes and dynamic facial exaggeration, zero 3D plastic gloss"
-lighting_base = "Cyberpunk neon saturated rim lighting, sharp comic shadow hatching, vivid neon cyan and acid yellow highlights"
-film_stock = "2D vector cel animation, gritty comic book halftone paper texture"
-global_suffix = "2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines, vibrant cel-shaded flat colors with gritty cyberpunk wasteland textures, expressive oversized eyes and dynamic facial exaggeration, zero 3D plastic gloss."
-modern_suffix = "2D cyber comic style, bold clean line art, comic book aesthetics. Clean video without any subtitles or text."
-negative_prompt = "3D render, CGI, photorealistic, realistic human skin, 3D plastic gloss, watermark, floating subtitles, live action"
+camera_base = "转台剧场 · 试演台，双人平视，主光与视轴以场地记录为准。"
+lighting_base = "唯一左上台灯；米色台面与靛幕差一整阶亮度。观众席始终画外。扫帚刷纸和拍掌分前后声场。"
+global_suffix = "实体毛毡偶与纸景，乳白、靛蓝、朱橘、铜绿，各材质保留接缝。"
+negative_prompt = "禁止画内生成字幕、台标和示意箭头。"
 
 [director_rules]
-silent_foreshadow_keywords_banned_in_dialogue = [
-    "假彩票", "联盟卧底"
-]
-always_banned_explicit_medical_terms_in_dialogue = [
-    "远视眼", "老花眼", "凸透镜", "度数"
-]
-banned_literary_vagueness_in_action = [
-    "内心涌起", "意识到真相", "史诗感", "高级感", "宿命感", "酷炫", "炸裂", "心想", "仿佛看到",
-    "inner bitterness", "realizes the", "feels a sense of", "thinks in his heart", "epic vibe"
-]
-psychological_arc_phases = [
-    "phase_1_setup_recon",
-    "phase_2_heist_execution",
-    "phase_3_bizarre_twist",
-    "phase_4_absurd_escape",
-]
-tts_max_rate_percent = 12
+psychological_arc_phases = ["rule", "take", "stop", "recognition", "return"]
 
-[spatial_rooms.room_ruined_overlook]
-description = "烂柯星废墟狙击哨所（180度南向机位锁）：左卡托重型望远镜、中破损钢筋掩体、右小黛全息通缉悬赏板"
-camera_left = "Kato crouching beside a massive brass tactical telescope tripod scanning the distant kiosk"
-center_foreground = "Crumbling reinforced concrete rebar bunker overlooking the neon junk alley"
-camera_right = "Xiaodai holding a flickering holographic bounty wanted board showing criminal rankings"
-interior_anchor_image = "references/overlook.jpg"
-banned_topology_contradictions = ["boardroom", "ancient tent"]
+[spatial_rooms.felt_stage]
+description = "转台剧场 · 试演台"
+camera_left = "铝罩灯在左上，绒团从左边候场区出入。"
+center_foreground = "奶白纸面中央留完整影区，常规底影很短，只有深靛毛边影皮能卷起。"
+camera_right = "铜铃与扫帚从右侧翼出现，末片金纸在右中之间，绒团一度站在它前面。"
+interior_anchor_image = "sets/master.jpg"
 
-[spatial_rooms.room_neon_kiosk]
-description = "星际彩票杂货铺（180度南向机位锁）：左霓虹刮刮乐展示柜、中全息收银台、右放风警报器"
-camera_left = "Glowing neon scratch-off lottery ticket display case with flickering jackpots"
-center_foreground = "Holographic checkout register counter with blinking credit scanner"
-camera_right = "Puffing exhaust vent with red blinking lookout alarm horn"
-interior_anchor_image = "references/kiosk.jpg"
-banned_topology_contradictions = ["boardroom", "ancient tent"]
+[acoustic_spaces.felt_stage]
+description = "唯一左上台灯；米色台面与靛幕差一整阶亮度。观众席始终画外。扫帚刷纸和拍掌分前后声场。"
+h3_audio_cue = "唯一左上台灯；米色台面与靛幕差一整阶亮度。观众席始终画外。扫帚刷纸和拍掌分前后声场。"
+ffmpeg_bg_filter = "anull"
 
-[spatial_rooms.room_bazaar_plaza]
-description = "烂柯星三不管露天集市（180度南向机位锁）：左星际文明评选台、中粉色怪咖演讲台、右围观外星摊贩"
-camera_left = "Interstellar Civilization Award banners fluttering above rusted market stalls"
-center_foreground = "PinkWeirdo standing on a rusted metal podium with microphone and red peace sash"
-camera_right = "Crowd of quirky alien vendors and street peddlers watching skeptically"
-interior_anchor_image = "references/plaza.jpg"
-banned_topology_contradictions = ["boardroom", "ancient tent"]
+[continuity_props."影皮"]
+name = "影皮"
+category = "prop"
+description = "不对称毛边、V 口、深靛。能被搬动，舞动永远跟铜铃；普通接触影不脱离双脚。"
 
-[spatial_rooms.room_lanke_tavern]
-description = "地下霓虹牌桌酒馆（180度南向机位锁）：左里贝抱头抓狂、中悬浮扑克筹码圆桌、右西木顶着白猫与联盟抓捕队长同桌斗地主"
-camera_left = "Libei clutching his frog-hood head in utter panic beside spilled energy mugs"
-center_foreground = "Floating magnetic card poker table with spinning holographic chips"
-camera_right = "Ximu wearing a smug grin with a fluffy white cat perched on his head playing cards with the Alliance Captain"
-interior_anchor_image = "references/tavern.jpg"
-banned_topology_contradictions = ["boardroom", "ancient tent"]
-
-# ============================================================================
-# Master-Stage Spatial Blocking & Slot Topology (L3 180° Axis-Lock)
-# ============================================================================
+[continuity_props."金纸"]
+name = "金纸"
+category = "prop"
+description = "最后一片在绒团脚边，铜铃因怕碰他而停帚，最终收入簸箕。"
 
 [[master_stages]]
-id = "stage_A_neon_bazaar_plaza"
-name = "烂柯星霓虹集市广场"
-description = "贯穿集市外景、废墟哨所、刮刮乐彩票亭与先进个人评选台的统一大场景（180度南向轴线锁死，机位严禁越轴翻转）"
-axis_lock = "180deg_south"
+id = "felt_stage"
+name = "转台剧场 · 试演台"
+description = "铝罩灯在左上，绒团从左边候场区出入。 奶白纸面中央留完整影区，常规底影很短，只有深靛毛边影皮能卷起。 铜铃与扫帚从右侧翼出现，末片金纸在右中之间，绒团一度站在它前面。"
+axis_lock = "整片以完整台口为坐标。失主、影皮、夺取者保持三角，关键停顿必须同框看见三者。只有取放影皮时切低位。主场母图供演员和灯位定位。动作镜统一使用带卷尾的扁平靛色影皮；同一边缘随帚起伏，停住时贴回纸面。"
 
-[master_stages.slots.Libei]
-x_slot = 0.18
-z_depth = 1.2
-facing = "right"
-initial_props = "crouching_behind_mailbox"
+[master_stages.slots.RongTuan]
+x_slot = 0.3
+z_depth = 0.55
+facing = "screen_right"
+initial_props = "起初两手空；中场双手搬影皮；还给铜铃之后接过簸箕。"
 
-[master_stages.slots.Ximu]
-x_slot = 0.38
-z_depth = 1.0
-facing = "right"
-initial_props = "holding_titanium_crowbar"
-
-[master_stages.slots.Kato]
-x_slot = 0.68
-z_depth = 1.5
-facing = "left"
-initial_props = "brass_tactical_telescope"
-
-[master_stages.slots.Xiaodai]
-x_slot = 0.85
-z_depth = 1.6
-facing = "left"
-initial_props = "holding_bounty_pad"
-
-[[master_stages]]
-id = "stage_B_underground_poker_tavern"
-name = "烂柯星地下霓虹牌桌酒馆"
-description = "贯穿地下酒馆包间卡座、悬浮磁力扑克桌与吧台洗碗池的统一大场景（180度南向轴线锁死，左中右相对站位绝对锁定）"
-axis_lock = "180deg_south"
-
-[master_stages.slots.Libei]
-x_slot = 0.18
-z_depth = 1.1
-facing = "right"
-initial_props = "spilled_energy_mugs"
-
-[master_stages.slots.Ximu]
-x_slot = 0.45
-z_depth = 0.9
-facing = "right"
-initial_props = "white_cat_on_hat_and_royal_flush_cards"
-
-[master_stages.slots.Kato]
+[master_stages.slots.TongLing]
 x_slot = 0.72
-z_depth = 1.0
-facing = "left"
-initial_props = "blaster_and_dishwashing_apron"
-
-[master_stages.slots.PinkWeirdo]
-x_slot = 0.88
-z_depth = 1.4
-facing = "left"
-initial_props = "vintage_rusted_megaphone"
-
-[acoustic_spaces.ruin_wind_ambience]
-description = "废墟荒原呼啸狂风与外星杂音底噪"
-ffmpeg_bg_filter = "volume=0.30"
-h3_audio_cue = "Sound: howling wasteland wind, gritty rustling debris, distant alien bazaar hum."
-
-[acoustic_spaces.neon_kiosk_hum]
-description = "杂货铺高频霓虹电流蜂鸣与全息警报滴滴声"
-ffmpeg_bg_filter = "lowpass=f=2400,volume=0.25"
-h3_audio_cue = "Sound: buzzing neon transformer hum, digital register beeps, electronic scratch ticker."
-
-[acoustic_spaces.tavern_jazz_chatter]
-description = "地下酒馆怪诞喧闹外星爵士乐与酒杯碰擦声"
-ffmpeg_bg_filter = "lowpass=f=1800,volume=0.22"
-h3_audio_cue = "Sound: quirky offbeat alien jazz trumpet, clinking glass mugs, murmur of gambling aliens."
+z_depth = 0.55
+facing = "screen_left"
+initial_props = "整片惯用同一只手握柄。停扫时影皮同时停；再次扫起，影皮才恢复动作。"

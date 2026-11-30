@@ -1,0 +1,185 @@
+schema_version = 1
+title = "第二把椅子"
+project = "reborn_coder"
+output_dir = "output/raw_clips/ep01_second_chair"
+
+[style]
+look = "县城照相馆彩色负片。褪蓝背景、浅奶油窗光和暗梅红针织衫。"
+suffix = "县城照相馆彩色负片。褪蓝背景、浅奶油窗光和暗梅红针织衫。"
+aspect = "16:9"
+
+[[characters]]
+name = "JiNan"
+tier = "protagonist"
+appearance = "2010 年二十六岁，眉线平直，头发向侧后梳，清瘦。2026 年只拍四十二岁时的手，右手食指同一小处薄茧。当年穿深蓝牛仔衬衣，裤袋里露半截擦镜布。今日整理旧店时只见棉袖。"
+voice = "青年声音清晰快，常在说一半时转身操作。问到空椅子时他终于正面对人。"
+ref_image = "characters/images/JiNan.jpg"
+costume_version = "first_production"
+display_name = "纪南"
+objective = "想给母亲拍一张不糊的正式照片；重来才发现她留的空椅子一直在等自己。"
+performance = "一响快门就先看屏幕上的清晰度；第二次忍住回头，坐得生硬，母亲碰了一下他的膝盖才笑。"
+continuity = "走线从桌侧松出，给母亲的一体线控始终连着机身，摄影机不移轴。"
+
+[[characters]]
+name = "YuanLan"
+tier = "protagonist"
+appearance = "五十二岁，颧骨稍高，短卷发露耳，嘴角笑起来一边先抬。暗梅色针织上衣、浅褐工作围裙，围裙口袋装一块擦椅面的布。"
+voice = "家常音色，中音偏暖，偶尔把话尾压回去，笑意更多落在动作里。"
+ref_image = "characters/images/YuanLan.jpg"
+costume_version = "first_production"
+display_name = "袁岚"
+objective = "儿子忙过许多客人的合照，她想留一张两个人都在的。她要自己挑下快门的那一下。"
+performance = "把第二把椅子一点点拨近，在椅面擦出第二个能坐的位置。接到线控也不急，等儿子坐稳。"
+continuity = "她在画右，不挪相机，不靠奇迹了解未来。新相纸里的两人就是椅子上的两人。"
+
+[[scenes]]
+id = "the_print"
+arc_phase = "return"
+era = "modern"
+room_id = "old_print"
+acoustic_space = "old_print"
+action = "2026 年。手把一张旧试照从抽屉的胶套取出。照片里母亲坐得笔直，旁边一张空椅。食指抚过椅背缺漆的角，木头忽然有了实感。"
+characters = ["JiNan"]
+props = ["单人试照", "木椅"]
+camera_motion = "70mm，桌面俯侧特写，由旧相纸切到同一把木椅。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/old-print.jpg"
+framing = "detail"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "旧纸沙沙，下一刻是椅脚擦地。"
+
+[[scenes]]
+id = "empty_on_purpose"
+arc_phase = "return"
+era = "modern"
+room_id = "photo_shop"
+acoustic_space = "photo_shop"
+action = "2010 年。纪南的手已握在那把椅背上。他看到年轻些的母亲，愣了一下。袁岚把旁边一把椅子也擦干净，伸手要他坐。"
+characters = ["JiNan", "YuanLan"]
+props = ["电脑", "相机", "有线遥控", "木椅"]
+camera_motion = "35mm，侧前方双人，桌、线控与椅子同框。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "YuanLan"
+line = "这把也摆正。肩膀得挨着才好看。"
+foley_cue = "旧显示器通电的低鸣。"
+
+[[scenes]]
+id = "timer"
+arc_phase = "repeat"
+era = "modern"
+room_id = "photo_shop"
+acoustic_space = "photo_shop"
+action = "纪南沿旧习按了定时试拍，人留在桌边看焦点；三声短响后相机自己拍了。母亲没看镜头，转头去看空椅。"
+characters = ["JiNan", "YuanLan"]
+props = ["电脑", "相机", "木椅"]
+camera_motion = "40mm，固定双人；画左他半转身朝电脑，右边两把椅子。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "JiNan"
+line = "我先看清不清楚。您坐着就行。"
+foley_cue = "三声倒数、一下电子快门。"
+
+[[scenes]]
+id = "who_sits"
+arc_phase = "ask"
+era = "modern"
+room_id = "photo_shop"
+acoustic_space = "photo_shop"
+action = "儿子把第二把椅子往角落收，以为挡了单人肖像。袁岚用鞋跟轻轻抵住椅腿，把椅子留在自己旁边。"
+characters = ["JiNan", "YuanLan"]
+props = ["木椅", "擦布"]
+camera_motion = "50mm，沿椅背平移到两人的视线。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "YuanLan"
+line = "我擦了半天，你往哪儿搬？"
+foley_cue = "椅脚轻响即止。"
+
+[[scenes]]
+id = "arm_the_remote"
+arc_phase = "give_control"
+era = "modern"
+room_id = "photo_shop"
+acoustic_space = "photo_shop"
+action = "纪南看椅子，看那根线。他取消定时，切到自己写的单次线控模式，确认一次就绪灯，把连着相机的遥控递到母亲手里。"
+characters = ["JiNan", "YuanLan"]
+props = ["电脑", "有线遥控", "相机"]
+camera_motion = "50mm，桌边动作随后摇向母亲，保持线的来路。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "JiNan"
+line = "这回不数了。您想什么时候拍，就什么时候按。"
+foley_cue = "按键卡嗒；没有倒数声。"
+
+[[scenes]]
+id = "wait_until"
+arc_phase = "give_control"
+era = "modern"
+room_id = "photo_shop"
+acoustic_space = "photo_shop"
+action = "他坐下，两手端正地放膝上，眼睛仍想往电脑跑。母亲握着按钮没有按，伸手把他僵直的一侧肩膀往自己身旁带。"
+characters = ["JiNan", "YuanLan"]
+props = ["木椅", "有线遥控"]
+camera_motion = "40mm，双人中景，相机只露画幅左边缘。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "YuanLan"
+line = "看我干吗。看前头。"
+foley_cue = "两张木椅各响一下，母子轻轻笑。"
+
+[[scenes]]
+id = "her_exposure"
+arc_phase = "print"
+era = "modern"
+room_id = "photo_shop"
+acoustic_space = "photo_shop"
+action = "袁岚轻轻碰一下儿子的膝盖，余光看见他终于笑了。这时她才按下手中的按钮，两人的肩仍挨着。"
+characters = ["JiNan", "YuanLan"]
+props = ["有线遥控", "木椅"]
+camera_motion = "55mm，母亲拇指与儿子靠过来的肩膀同框。"
+aspect = "16:9"
+duration = 4
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "一次短促的快门，音尾从过去连向现在。"
+
+[[scenes]]
+id = "the_new_print"
+arc_phase = "print"
+era = "modern"
+room_id = "old_print"
+acoustic_space = "old_print"
+action = "2026 年。年长的手已捏着同一张白边试照。左边从前空着的椅子上，现在是年轻的自己。手指沿白边停在母亲握遥控的位置。"
+characters = ["JiNan"]
+props = ["双人试照"]
+camera_motion = "70mm，回到开篇的桌面俯侧角度。"
+aspect = "16:9"
+duration = 3
+ref_image = "sets/new-print.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "柜台上的胶套轻响。"

@@ -1,0 +1,185 @@
+schema_version = 1
+title = "爸那碗什么味"
+project = "last_batch_omni12"
+output_dir = "output/raw_clips/ep01_two_bowls"
+
+[style]
+look = "家中最后一顿饭的日常写实。水磨石灰、青白日光，红油为唯一醒目的暖色道具。"
+suffix = "家中最后一顿饭的日常写实。水磨石灰、青白日光，红油为唯一醒目的暖色道具。"
+aspect = "16:9"
+
+[[characters]]
+name = "WenQiu"
+tier = "protagonist"
+appearance = "三十七岁，宽额，齐耳直发，肩略内收。习惯用手掌测灶口的热气。藏青卷袖衬衣，袖口干净，靠窗那面显出面料磨薄的纹。"
+voice = "中低音，习惯问句说得像定论，真正问妹妹时音量才小下来。"
+ref_image = "characters/images/WenQiu.jpg"
+costume_version = "first_production"
+display_name = "闻秋"
+objective = "交钥匙前想把爸爸那碗面再煮一回。她记得葱香的清汤，进厨房就自然地做最大的一份决定。"
+performance = "争辩时拿起调味罐却不往下倒。发现妹妹也记得一个父亲后，把辣油勺伸向妹妹那只碗。"
+continuity = "她自己吃清葱，最后亲手调的是妹妹的辣碗。先放勺再端碗。"
+
+[[characters]]
+name = "WenXia"
+tier = "protagonist"
+appearance = "二十九岁，低束的发卷、眼下浅雀斑，站着时把重心落在一条腿上。姜褐外套，袖上蹭着面粉，一侧口袋有留待封箱的短布带。"
+voice = "略高，反应快，回忆爸爸时声线放平，不用抽泣。"
+ref_image = "characters/images/WenXia.jpg"
+costume_version = "first_production"
+display_name = "闻夏"
+objective = "想留住小时候放学进门闻到的那碗红油味。姐姐开口越笃定，她越怕自己的记忆被收进箱底。"
+performance = "先把红油推到锅前，听见姐姐的问题后把碟收回案板。最后替姐姐把小葱用热汤烫软。"
+continuity = "她自己吃辣，最后递给姐姐的是清葱碗。两个人端碗的方向不能对调。"
+
+[[scenes]]
+id = "half_a_handful"
+arc_phase = "cook"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "闻夏从纸箱边摸出最后一小把干面。闻秋掂了掂，把原本取出的大碗收回，换两只小的。手背推开封箱的布带。"
+characters = ["WenQiu", "WenXia"]
+props = ["干面", "两只白碗", "小锅"]
+camera_motion = "35mm，横过案台，两只碗和门边纸箱都在。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenQiu"
+line = "就剩这点。煮了吧，吃完交钥匙。"
+foley_cue = "水轻响，楼道电梯合门。"
+
+[[scenes]]
+id = "her_version"
+arc_phase = "cook"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "面下清水。闻秋抓一撮小葱在掌心，对着空碗比了比，没有下锅。"
+characters = ["WenQiu", "WenXia"]
+props = ["干面", "小锅", "葱"]
+camera_motion = "45mm，灶左中景，先看清水再看切葱。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenQiu"
+line = "爸做的那碗，葱得拿热汤烫一下。"
+foley_cue = "案板上切过最后两刀。"
+
+[[scenes]]
+id = "two_memories"
+arc_phase = "disagree"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "闻夏捧出一小碟红油，绕过葱推到锅前。闻秋顺手护了下锅沿。两人都停住，没有哪一种调料落下去。"
+characters = ["WenQiu", "WenXia"]
+props = ["葱", "红油", "小锅"]
+camera_motion = "50mm，留在案台同侧，让两只手落在不同调料上。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenXia"
+line = "那怎么会是爸那碗？我放学一开门，先闻见辣油。"
+foley_cue = "碟底刮过水磨石，汤仍在沸。"
+
+[[scenes]]
+id = "the_question"
+arc_phase = "ask"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "闻秋松开护锅的手。闻夏望向小锅，想起爸爸总是端着碗站在锅边，想不起自己从里面夹过一筷子。"
+characters = ["WenQiu", "WenXia"]
+props = ["红油", "小锅"]
+camera_motion = "55mm，双人肩像，锅里的水花在画底。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenQiu"
+line = "他自己吃的那碗，你尝过吗？"
+foley_cue = "沸水鼓一下。问题后留气口。"
+
+[[scenes]]
+id = "no_one_tasted"
+arc_phase = "ask"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "闻夏摇头。闻秋看着她，也摇头，一边关火，一边把白水面平均挑进两碗。两人看着两碗一模一样的清面。"
+characters = ["WenQiu", "WenXia"]
+props = ["小锅", "两只白碗"]
+camera_motion = "45mm，轻移到两只空碗。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenQiu"
+line = "我早上吃完就上学了。他总说，你先走。"
+foley_cue = "关火声，筷子挑面和汤水滴落。"
+
+[[scenes]]
+id = "season_for_you"
+arc_phase = "offer"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "闻秋取红油给自己面前那碗点上半勺，望妹妹。闻夏用手指比了一点点；姐姐再添几滴。妹妹在另一碗放葱，舀热汤烫软，递到姐姐手边。"
+characters = ["WenQiu", "WenXia"]
+props = ["两只白碗", "红油", "葱", "热汤"]
+camera_motion = "40mm，正对双人和碗，双手全程留在画内。"
+aspect = "16:9"
+duration = 10
+ref_image = "sets/clear-bowls.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenXia"
+line = "再一点。对，停。"
+foley_cue = "勺沿碰碟，再是热汤浇葱。"
+
+[[scenes]]
+id = "taste_it"
+arc_phase = "taste"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "姐姐把辣碗推给妹妹，接过清葱碗。她俩靠着案台，先后尝一口。闻秋咽下去，发现嘴角沾汤，妹妹递过干布。"
+characters = ["WenQiu", "WenXia"]
+props = ["清葱碗", "红油碗"]
+camera_motion = "50mm，固定侧中景，两人之间留放勺的地方。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/spicy-bowl.jpg"
+framing = "ensemble"
+dialogue_mode = "lipsync"
+speaker = "WenQiu"
+line = "嗯。葱刚好。"
+foley_cue = "两次吸面声，一声很轻的笑。"
+
+[[scenes]]
+id = "pack_both"
+arc_phase = "taste"
+era = "modern"
+room_id = "last_kitchen"
+acoustic_space = "last_kitchen"
+action = "闻夏拿起红油瓶。姐姐给她腾出箱中一格，顺手把剩的葱也裹好放进去。两只动过筷的碗仍并排放着。"
+characters = ["WenQiu", "WenXia"]
+props = ["红油", "葱", "布带"]
+camera_motion = "45mm，从案面轻摇向未封的最后一只箱。"
+aspect = "16:9"
+duration = 6
+ref_image = "sets/master.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "布带滑过纸箱，两只勺碰一下。"

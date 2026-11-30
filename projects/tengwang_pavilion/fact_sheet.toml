@@ -1,0 +1,56 @@
+[project]
+id = "tengwang_pavilion"
+name = "滕王阁序 · 一冬"
+pipeline_type = "story"
+episode_aspect = "16:9"
+style_preset = "authored"
+production_mode = "cinematic_drama"
+
+[style_lock]
+camera_base = "洪州临江小塾 · 西厢，双人平视，主光与视轴以场地记录为准。"
+lighting_base = "傍晚江面余光掠过灰墙，左亮右暗，衣纹仍有层次。院里孩子散学声渐远，室内只剩席响和低声。"
+global_suffix = "唐代临江生活写实，浅泥灰、栗褐、晚铜色水光。阴影保留墙面肌理。"
+negative_prompt = "禁止画内生成字幕、台标和示意箭头。"
+
+[director_rules]
+psychological_arc_phases = ["offer", "temptation", "deadline", "choice", "departure"]
+
+[spatial_rooms.school_room]
+description = "洪州临江小塾 · 西厢"
+camera_left = "左是靠墙矮榻，榻后小窗见江光；脚边容两只鞋。"
+center_foreground = "前景苇席和一条褪色布带，二人伸手范围各自清楚。"
+camera_right = "右是通泥院的单扇木门。卢衡坐在内侧矮凳上，王勃离场必经过他。"
+interior_anchor_image = "sets/master.jpg"
+
+[acoustic_spaces.school_room]
+description = "傍晚江面余光掠过灰墙，左亮右暗，衣纹仍有层次。院里孩子散学声渐远，室内只剩席响和低声。"
+h3_audio_cue = "傍晚江面余光掠过灰墙，左亮右暗，衣纹仍有层次。院里孩子散学声渐远，室内只剩席响和低声。"
+ffmpeg_bg_filter = "anull"
+
+[continuity_props."苇席"]
+name = "苇席"
+category = "prop"
+description = "单一苇卷归王勃。入屋卷起，动心展开一尺，放弃聘位后重卷并带出门。"
+
+[continuity_props."布带"]
+name = "布带"
+category = "prop"
+description = "窄端有旧折痕，只有一根；散开一次、系紧一次。"
+
+[[master_stages]]
+id = "school_room"
+name = "洪州临江小塾 · 西厢"
+description = "左是靠墙矮榻，榻后小窗见江光；脚边容两只鞋。 前景苇席和一条褪色布带，二人伸手范围各自清楚。 右是通泥院的单扇木门。卢衡坐在内侧矮凳上，王勃离场必经过他。"
+axis_lock = "全片待在西厢。镜头从南墙看榻与院门。开门时有风和院声，门外传来挑担踩过湿泥的声音。最后让人出画，机位留下看榻；一个室内就能看清他的去留。"
+
+[master_stages.slots.WangBo]
+x_slot = 0.3
+z_depth = 0.55
+facing = "screen_right"
+initial_props = "手上只有一条宽布带；坐定时铺席只到榻沿，动身后席卷由他自己携带。"
+
+[master_stages.slots.LuHeng]
+x_slot = 0.72
+z_depth = 0.55
+facing = "screen_left"
+initial_props = "他只动榻脚和门，席带属于旅人；始终在通院门侧。"

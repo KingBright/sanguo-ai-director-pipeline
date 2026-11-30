@@ -1,42 +1,23 @@
-# Character profiles for consistent character generation in Google Flow & MiniMax H3
-# Injected into movie.toml [[characters]] blocks with era-aware costume isolation
+[[characters]]
+name = "JiHeng"
+tier = "protagonist"
+appearance = "三十三岁，现代展陈木工。窄脸，短茬头发，鼻梁晒出浅印，指甲边有木粉。水洗墨绿棉工装、灰长裤，同一件衣服穿过门槛，身上没有通讯设备。"
+voice = "说话很省，习惯先做再问。第二次说话比第一次轻。"
+ref_image = "characters/images/JiHeng.jpg"
+costume_version = "first_production"
+display_name = "季衡"
+objective = "试装博物馆的居民门框时来到西县。他想赶在董禾离家前，替她把旧刻度完整抄走。"
+performance = "喜欢用脚试水平；量错后下意识想解释，看到人家的光脚印就闭口，把炭交回去。"
+continuity = "执杖时先左手扶上端，右手留给董禾划线。进门后两脚着地不再跨界。"
 
 [[characters]]
-name = "GuYuan"
-appearance = "21-year-old youthful and handsome Chinese male college student (locked facial bone structure: sharp defined jawline, straight nose bridge, natural parted black hair with light wispy bangs, wearing sleek black-rimmed rectangular eyeglasses at all times, carrying a matte-black hard-shell eyeglasses case with a spare pair of metal-rimmed glasses and a white crane feather fan). Shot on ARRI Alexa 65 with Panavision anamorphic lens, Rembrandt classical oil-painting chiaroscuro lighting, Kodak Vision3 500T film grain."
-appearance_modern = "21-year-old youthful and handsome Chinese male college student (locked facial bone structure: sharp defined jawline, straight nose bridge, natural parted black hair with light wispy bangs, wearing sleek black-rimmed rectangular eyeglasses). Wearing a casual dark charcoal hoodie with his campus cosplay Zhuge Liang white crane-patterned outer robe half-draped over his shoulders. Shot on ARRI Alexa 65 with Panavision anamorphic lens, Rembrandt chiaroscuro tungsten lighting, Kodak Vision3 500T film grain."
-appearance_ancient = "21-year-old youthful and handsome Chinese male college student (locked facial bone structure: sharp defined jawline, straight nose bridge, natural parted black hair with light wispy bangs, wearing sleek black-rimmed rectangular eyeglasses). Wearing his full Zhuge Liang cosplay scholar outfit (white Hanfu inner robe and dark-indigo crane-patterned cloak) over his modern collar, holding a white crane feather fan, with a matte-black hard-shell eyeglasses case clipped to his chest strap. Shot on ARRI Alexa 65 with Panavision anamorphic lens, Rembrandt chiaroscuro lighting, Kodak Vision3 500T film grain."
-ref_image = "characters/images/guyuan_ancient_v2.jpg"
-ref_image_modern = "characters/images/guyuan_modern_v2.jpg"
-ref_image_ancient = "characters/images/guyuan_ancient_v2.jpg"
-voice = "沉静青年男声-v1"
-
-[[characters]]
-name = "ZhugeLiang"
-appearance = "Chancellor Zhuge Liang at age 47 (First Northern Expedition, 228 AD), closely modeled after the iconic 1994 CCTV Three Kingdoms portrayal by Tang Guoqiang. Dignified, handsome and noble Chinese scholarly face, expressive sword-like eyebrows, deep intelligent and compassionate eyes, straight nose, classic well-groomed three-stranded long black beard. Wearing the iconic tall teal/dark-blue silk GuanJin headdress and wide-sleeved white crane-patterned robe (HeChang) with blue-and-gold woven brocade trim, holding a white crane feather fan. Shot on ARRI Alexa 65 with Panavision anamorphic lens, live-action historical drama realism blended with Rembrandt classical oil-painting chiaroscuro lighting, Kodak Vision3 500T film grain."
-ref_image = "characters/images/zhugeliang_v2.jpg"
-voice = "温厚沉稳青年男声-v1"
-
-[[characters]]
-name = "WeiYan"
-appearance = "Fierce Shu Han vanguard general Wei Yan in his early 40s, bearded commanding face with sharp fearless eyes, wearing heavy crimson-and-bronze mountain scale armor and dark battle cloak, gripping his curved long-blade sabre at his waist."
-ref_image = "characters/images/weiyan.jpg"
-voice = "磁性沧桑中年男声-v1"
-
-[[characters]]
-name = "MaSu"
-appearance = "Proud and handsome Chinese military advisor-general in his late 30s, sharp haughty gaze, fair skin, wearing ornate silver-scale Shu Han general armor with pristine white silk battle cloak, holding a sword pommel with arrogant confidence, high military crest helmet."
-ref_image = "characters/images/masu.jpg"
-voice = "冷硬自信青年男声-v1"
-
-[[characters]]
-name = "OfficerWang"
-appearance = "Veteran Shu Han general Wang Ping in his late 30s, sturdy battle-hardened face with stubble beard and grounded practical demeanor, wearing weathered heavy leather and iron lamellar armor, holding military pass tokens and a map scroll."
-ref_image = "characters/images/wangping.jpg"
-voice = "磁性沧桑中年男声-v1"
-
-[[characters]]
-name = "ZhangHe"
-appearance = "Fierce veteran Cao Wei general in his 50s, battle-hardened weathered face with thick greying beard and scarred cheek, wearing heavy dark iron plate armor with bronze tiger motifs, flowing crimson battle cloak, menacing commanding general aura."
-ref_image = "characters/images/zhanghe.jpg"
-voice = "慈祥睿智老年男声-v1"
+name = "DongHe"
+tier = "protagonist"
+appearance = "十九岁，西县人。面颊宽，眼睛眯起来量直线，脖颈晒成暖色，长发在颈后盘牢。灰褐交领短襦，土红布裙，绑带打在身侧。一件已装满的布包贴脚放。"
+voice = "清亮，平时说话快，纠正地面时放慢，给对方留挪脚的时间。"
+ref_image = "characters/images/DongHe.jpg"
+costume_version = "first_production"
+display_name = "董禾"
+objective = "七岁的弟弟已由邻人领到队前；她答应把去年的身高一并带走。赶路带不动门柱。"
+performance = "紧张时揉指上的炭末。她只纠正位置一次，随后自己接过杖划线，对回家后的用法有最后决定权。"
+continuity = "三道炭痕从低到高；作记时先比齐旧线再落炭。末尾她掌杖。"

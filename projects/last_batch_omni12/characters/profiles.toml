@@ -1,0 +1,23 @@
+[[characters]]
+name = "WenQiu"
+tier = "protagonist"
+appearance = "三十七岁，宽额，齐耳直发，肩略内收。习惯用手掌测灶口的热气。藏青卷袖衬衣，袖口干净，靠窗那面显出面料磨薄的纹。"
+voice = "中低音，习惯问句说得像定论，真正问妹妹时音量才小下来。"
+ref_image = "characters/images/WenQiu.jpg"
+costume_version = "first_production"
+display_name = "闻秋"
+objective = "交钥匙前想把爸爸那碗面再煮一回。她记得葱香的清汤，进厨房就自然地做最大的一份决定。"
+performance = "争辩时拿起调味罐却不往下倒。发现妹妹也记得一个父亲后，把辣油勺伸向妹妹那只碗。"
+continuity = "她自己吃清葱，最后亲手调的是妹妹的辣碗。先放勺再端碗。"
+
+[[characters]]
+name = "WenXia"
+tier = "protagonist"
+appearance = "二十九岁，低束的发卷、眼下浅雀斑，站着时把重心落在一条腿上。姜褐外套，袖上蹭着面粉，一侧口袋有留待封箱的短布带。"
+voice = "略高，反应快，回忆爸爸时声线放平，不用抽泣。"
+ref_image = "characters/images/WenXia.jpg"
+costume_version = "first_production"
+display_name = "闻夏"
+objective = "想留住小时候放学进门闻到的那碗红油味。姐姐开口越笃定，她越怕自己的记忆被收进箱底。"
+performance = "先把红油推到锅前，听见姐姐的问题后把碟收回案板。最后替姐姐把小葱用热汤烫软。"
+continuity = "她自己吃辣，最后递给姐姐的是清葱碗。两个人端碗的方向不能对调。"

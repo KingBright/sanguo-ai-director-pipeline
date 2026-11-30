@@ -1,34 +1,23 @@
 [[characters]]
-name = "Ximu"
+name = "RongTuan"
 tier = "protagonist"
-appearance = "Green chubby one-eyed alien goblin Ximu (oversized single glossy cyclops eye, large horizontal pink bat ears, round potbelly, wearing a baggy beige hoodie with rolled-up sleeves, holding a titanium crowbar and lottery tickets). 2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines, vibrant cel-shaded flat colors, expressive dynamic facial exaggeration."
-voice = "rigel"
-ref_image = "characters/images/ximu_anchor.png"
+appearance = "橘红倒梨形小偶，三簇奶白冠毛，黑珠眼，两短臂、两平足。比铜铃矮半个头以上。贴身靛蓝小马甲，背部一条手缝线。身体用羊毛毡，几步一颠。"
+voice = "没有词。急时吸短气，邀请对方时只留衣料摩擦声。"
+ref_image = "characters/images/RongTuan.jpg"
+costume_version = "first_production"
+display_name = "绒团"
+objective = "想在试演中独揽谢幕。他以为只要把会跳舞的影皮挪到脚下，台上的掌声就是自己的。"
+performance = "见观众便脚尖踮起；偷拿时先看观众席才看失主。露馅后放低重心，双手托回影皮。"
+continuity = "起初两手空；中场双手搬影皮；还给铜铃之后接过簸箕。"
 
 [[characters]]
-name = "Libei"
+name = "TongLing"
 tier = "protagonist"
-appearance = "Purple-skinned lanky youthful alien partner Libei (large yellow sclera eyes, wearing a neon-green frog-head hood with bulging cartoon eyes and felt teeth, orange tactical goggles over forehead, oversized mismatched sneakers). 2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines, comic cel shading."
-voice = "sirius"
-ref_image = "characters/images/libei_anchor.png"
-
-[[characters]]
-name = "Kato"
-tier = "supporting"
-appearance = "Massive purple-skinned horned troll bounty hunter Kato (two sharp curved cranial horns, prominent forehead bone crests, rugged jutting lower fangs, heavy weathered cyber-leather tactical armor, carrying a giant brass telescope and blasters). 2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines."
-voice = "charon"
-ref_image = "characters/images/kato_anchor.png"
-
-[[characters]]
-name = "Xiaodai"
-tier = "supporting"
-appearance = "Purple-haired deadpan alien sister Xiaodai (straight bob-cut ultraviolet hair, oversized round circular spectacles, pointed elf-like ears, sleek dark plum turtleneck vest, clutching a glowing cyan holographic wanted bounty tablet). 2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines."
-voice = "vega"
-ref_image = "characters/images/xiaodai_anchor.png"
-
-[[characters]]
-name = "PinkWeirdo"
-tier = "supporting"
-appearance = "Extremely quirky pink rubbery alien weirdo PinkWeirdo (impossibly long noodle neck, single wide-open unblinking eye on teardrop head, wearing a dirty white ribbed tank top draped with a bright red satin sash embroidered with '星际和平先进个人', holding a vintage rusted megaphone). 2D Western-meets-Cyberpunk Comic Cel-Shaded Animation, bold black ink outlines."
-voice = "spica"
-ref_image = "characters/images/pinkweirdo_anchor.png"
+appearance = "铜绿偏橄榄的风琴褶长身，米白眼，细靛腿，身高和扫帚柄相近。赭黄工具围裙，背面有一枚挂扣，可挂卷起的影皮；扫帚宽而软。"
+voice = "没有对白。节奏来自帚毛扫纸和手偶褶身的轻响。"
+ref_image = "characters/images/TongLing.jpg"
+costume_version = "first_production"
+display_name = "铜铃"
+objective = "要在下一场开幕前清完金纸。她的清扫自有节奏。即便听见掌声，也得等别人让开最后一小片纸。"
+performance = "扫两下，腕子一翻，帚头划半圆。遇到挡路先收住腕子；轮到自己时并不摆明星架势。"
+continuity = "整片惯用同一只手握柄。停扫时影皮同时停；再次扫起，影皮才恢复动作。"

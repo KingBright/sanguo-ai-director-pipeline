@@ -71,7 +71,7 @@ class LintReport:
             f"总镜头数: {self.scene_count} 幕 | 质检结果: {'✅ 通过 (PASS)' if self.passed else '❌ 阻断 (BLOCKED - 存在违反导演铁律项)'}",
         ]
         if not self.issues:
-            lines.append("✨ 全部镜头已 100% 通过 L1(叙事弧光/静默伏笔/禁直白说破)、L2(事实锁/时代隔离)、L3(空间建置/三维房间拓扑/声学滤波)、L4(物理焦段/台词视觉证据对齐/去文学化) 审查！")
+            lines.append("本项目分镜的已配置检查均通过。")
         else:
             lines.append("\n发现以下需要修正的工程问题:")
             for idx, iss in enumerate(self.issues, 1):
@@ -156,13 +156,14 @@ class DirectorLinter:
                 last_phase_idx = max(last_phase_idx, curr_phase_idx)
 
             # --- L1 Check 2: Mandatory Script Line / Voiceover ---
-            if not line.strip():
+            planned_silence = sc.get("dialogue_mode") == "silent" and str(sc.get("foley_cue") or "").strip()
+            if not line.strip() and not planned_silence:
                 issues.append(LintIssue(
                     level="ERROR",
                     layer="L1-台词与叙事锁",
                     scene_id=sc_id,
                     message="镜头缺少核定台词或画外音 (`line`)。",
-                    suggestion="在分镜配置中补充与 `script.md` 严格对齐的 `speaker` 与 `line`。"
+                    suggestion="请补全台词；无对白段落注明 dialogue_mode = silent 并填写现场声 foley_cue。"
                 ))
 
             # --- L1 Check 3: Chekhov's Gun Silent Foreshadowing & Show-Don't-Tell Protection ---

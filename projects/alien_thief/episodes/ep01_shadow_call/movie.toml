@@ -1,0 +1,166 @@
+schema_version = 1
+title = "影子替谁谢幕"
+project = "alien_thief"
+output_dir = "output/raw_clips/ep01_shadow_call"
+
+[style]
+look = "实体毛毡偶与纸景，乳白、靛蓝、朱橘、铜绿，各材质保留接缝。"
+suffix = "实体毛毡偶与纸景，乳白、靛蓝、朱橘、铜绿，各材质保留接缝。"
+aspect = "16:9"
+
+[[characters]]
+name = "RongTuan"
+tier = "protagonist"
+appearance = "橘红倒梨形小偶，三簇奶白冠毛，黑珠眼，两短臂、两平足。比铜铃矮半个头以上。贴身靛蓝小马甲，背部一条手缝线。身体用羊毛毡，几步一颠。"
+voice = "没有词。急时吸短气，邀请对方时只留衣料摩擦声。"
+ref_image = "characters/images/RongTuan.jpg"
+costume_version = "first_production"
+display_name = "绒团"
+objective = "想在试演中独揽谢幕。他以为只要把会跳舞的影皮挪到脚下，台上的掌声就是自己的。"
+performance = "见观众便脚尖踮起；偷拿时先看观众席才看失主。露馅后放低重心，双手托回影皮。"
+continuity = "起初两手空；中场双手搬影皮；还给铜铃之后接过簸箕。"
+
+[[characters]]
+name = "TongLing"
+tier = "protagonist"
+appearance = "铜绿偏橄榄的风琴褶长身，米白眼，细靛腿，身高和扫帚柄相近。赭黄工具围裙，背面有一枚挂扣，可挂卷起的影皮；扫帚宽而软。"
+voice = "没有对白。节奏来自帚毛扫纸和手偶褶身的轻响。"
+ref_image = "characters/images/TongLing.jpg"
+costume_version = "first_production"
+display_name = "铜铃"
+objective = "要在下一场开幕前清完金纸。她的清扫自有节奏。即便听见掌声，也得等别人让开最后一小片纸。"
+performance = "扫两下，腕子一翻，帚头划半圆。遇到挡路先收住腕子；轮到自己时并不摆明星架势。"
+continuity = "整片惯用同一只手握柄。停扫时影皮同时停；再次扫起，影皮才恢复动作。"
+
+[[scenes]]
+id = "two_brushes"
+arc_phase = "rule"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "试演间隙，铜铃擦过一片纸。把沾灰的舞台影皮从身侧解下，摊在右边；她接着扫两下，再翻腕。摊开的影皮在地板上重复两下和半圈。绒团从左侧探头。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮", "金纸", "试演铃"]
+camera_motion = "35mm，固定全身台口，铜铃和影皮同框。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "沙、沙、唰。侧台一记试演铃。"
+
+[[scenes]]
+id = "sneak_it_over"
+arc_phase = "take"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "铜铃背过身去清台边。绒团盯着折动的影皮，听见试演铃余音。他把影皮前沿卷起，抱到亮处铺在自己脚边。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮"]
+camera_motion = "45mm，低位横移，保留背景中铜铃的手。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "毡皮在纸面上窸窣；边侧仍是做工声。"
+
+[[scenes]]
+id = "borrowed_applause"
+arc_phase = "take"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "铜铃左右扫，再划一道弧；影皮的缺口也甩出一道漂亮的弧。绒团看见第一个起伏便追着踩两步，末步赶巧落在弧顶。画外响起第一串掌声。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮", "金纸"]
+camera_motion = "35mm，正面全景同时容下扫帚与绒团。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "先刷地、后落脚、再掌声，三个声点依次进入。"
+
+[[scenes]]
+id = "last_scrap"
+arc_phase = "stop"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "最后一片金纸贴着绒团脚边。铜铃怕扫到他，抬帚等他走开。影皮同一刻软下去。绒团夸张跺两脚，迟到的掌声也消失了。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮", "金纸"]
+camera_motion = "40mm，保持台口，脚下金纸和停下的腕都在框里。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "帚停，毡脚噗噗两声，观众席归静。"
+
+[[scenes]]
+id = "understand"
+arc_phase = "recognition"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "绒团退半步让开金纸。铜铃一转腕要去够它，毡的同一条卷尾随之抬起。绒团停止摆造型，发现观众还在看自己，转身面向她。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮", "金纸"]
+camera_motion = "50mm，中双人，视线依次接上纸片、扫帚、影皮。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "一声短刷，静下来。"
+
+[[scenes]]
+id = "give_the_stage"
+arc_phase = "return"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "绒团把整张影皮托回铜铃脚下，向观众席摊开空手。接着退到她侧后，拾起簸箕，给她举到金纸下面。铜铃进入原属于他的亮处。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮", "簸箕"]
+camera_motion = "35mm，二者全身，台中心位置从左交给右。"
+aspect = "16:9"
+duration = 8
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "只有两偶衣料摩擦，一点观众挪动声。"
+
+[[scenes]]
+id = "their_bow"
+arc_phase = "return"
+era = "fantasy"
+room_id = "felt_stage"
+acoustic_space = "felt_stage"
+action = "铜铃连扫两下，在最后那一下把金纸卷入绒团的簸箕。影皮随她划完半圈。掌声回来；她先鞠躬，又向旁边举簸箕的小偶颔首。他这才跟上。"
+characters = ["RongTuan", "TongLing"]
+props = ["扫帚", "影皮", "簸箕", "金纸"]
+camera_motion = "35mm，停在台口不切，让清扫和谢幕连成一个动作。"
+aspect = "16:9"
+duration = 7
+ref_image = "sets/flat-shadow.jpg"
+framing = "ensemble"
+dialogue_mode = "silent"
+speaker = ""
+line = ""
+foley_cue = "沙、沙、唰。纸落进簸箕后才有第二轮掌声。"

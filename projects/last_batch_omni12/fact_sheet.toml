@@ -1,0 +1,56 @@
+[project]
+id = "last_batch_omni12"
+name = "半份 · 爸那碗什么味"
+pipeline_type = "story"
+episode_aspect = "16:9"
+style_preset = "authored"
+production_mode = "cinematic_drama"
+
+[style_lock]
+camera_base = "父亲旧居 · 灶台，双人平视，主光与视轴以场地记录为准。"
+lighting_base = "青绿色自然光，真正暖色给红油和手部。窗外电梯走一趟，屋内声音从煮水变成勺碰瓷。"
+global_suffix = "家中最后一顿饭的日常写实。水磨石灰、青白日光，红油为唯一醒目的暖色道具。"
+negative_prompt = "禁止画内生成字幕、台标和示意箭头。"
+
+[director_rules]
+psychological_arc_phases = ["cook", "disagree", "ask", "offer", "taste"]
+
+[spatial_rooms.last_kitchen]
+description = "父亲旧居 · 灶台"
+camera_left = "窗和单灶在左，只有一口小锅，闻秋能在画内抬手关火。"
+center_foreground = "水磨石案台上两只等大的小白碗，葱、红油分置两边。两只碗一开始都空。"
+camera_right = "闻夏站右，门边两只封好的搬家纸箱，房内余物只有眼前这一顿。"
+interior_anchor_image = "sets/master.jpg"
+
+[acoustic_spaces.last_kitchen]
+description = "青绿色自然光，真正暖色给红油和手部。窗外电梯走一趟，屋内声音从煮水变成勺碰瓷。"
+h3_audio_cue = "青绿色自然光，真正暖色给红油和手部。窗外电梯走一趟，屋内声音从煮水变成勺碰瓷。"
+ffmpeg_bg_filter = "anull"
+
+[continuity_props."两只白碗"]
+name = "两只白碗"
+category = "prop"
+description = "两空碗→各有少量清面→一清葱一红油→互递。碗底区分，镜中无文字。"
+
+[continuity_props."小锅"]
+name = "小锅"
+category = "prop"
+description = "只清煮，分碗后才调料。最后关火，余面已分尽。"
+
+[[master_stages]]
+id = "last_kitchen"
+name = "父亲旧居 · 灶台"
+description = "窗和单灶在左，只有一口小锅，闻秋能在画内抬手关火。 水磨石案台上两只等大的小白碗，葱、红油分置两边。两只碗一开始都空。 闻夏站右，门边两只封好的搬家纸箱，房内余物只有眼前这一顿。"
+axis_lock = "视线从灶火顺到案板，不离厨房；两只碗始终可辨。为给对方调味，最后一度把两碗放到各自惯用手边，再横过案板互递，人物互换碗而不换站位。"
+
+[master_stages.slots.WenQiu]
+x_slot = 0.3
+z_depth = 0.55
+facing = "screen_right"
+initial_props = "她自己吃清葱，最后亲手调的是妹妹的辣碗。先放勺再端碗。"
+
+[master_stages.slots.WenXia]
+x_slot = 0.72
+z_depth = 0.55
+facing = "screen_left"
+initial_props = "她自己吃辣，最后递给姐姐的是清葱碗。两个人端碗的方向不能对调。"

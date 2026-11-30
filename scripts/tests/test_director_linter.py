@@ -51,6 +51,21 @@ class ReferenceImageResolutionTests(unittest.TestCase):
                 report = director_linter.DirectorLinter(project / "fact_sheet.toml").lint_manifest(manifest)
             self.assertTrue(report.passed, report.format_report())
 
+    def test_deliberate_silence_requires_an_audible_action(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project, manifest = self.make_project(Path(directory))
+            self.make_anchor(project)
+            original = manifest.read_text().replace('line = "你好"', 'line = ""')
+            for mode, cue, expected in (
+                ("silent", "帚毛停在纸边", True),
+                ("silent", "", False),
+                ("lipsync", "现场声", False),
+            ):
+                with self.subTest(mode=mode, cue=cue):
+                    manifest.write_text(original + f'dialogue_mode = "{mode}"\nfoley_cue = "{cue}"\n')
+                    report = director_linter.DirectorLinter(project / "fact_sheet.toml").lint_manifest(manifest)
+                    self.assertEqual(report.passed, expected, report.format_report())
+
     def test_reference_missing_from_both_roots_is_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

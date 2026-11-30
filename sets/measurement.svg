@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 365" role="img" aria-labelledby="title desc">
+<title id="title">门里量的 · 道具组侧视施工图</title>
+<desc id="desc">同一条炭痕距内地面一百厘米。杖放在高八厘米的门槛时只抄得九十二厘米。把杖底移到内地面才能抄得原高度。</desc>
+<rect width="920" height="365" fill="#faf7ee"/>
+<g font-family="system-ui, sans-serif" fill="#282820">
+<text x="36" y="40" font-size="23">门里量的　｜　杖底与原点</text>
+<text x="36" y="67" font-size="14">排练道具示意。实拍使用同一根杖、同一条炭痕；示例尺寸供木工核对。</text>
+<g stroke="#302d27" stroke-width="2">
+<path d="M48 285H420 M500 285H872"/>
+<path fill="#ae886c" d="M70 110H95V285H70z M522 110H547V285H522z"/>
+<path fill="#ddbe92" d="M130 271H270V285H130z M582 271H722V285H582z"/>
+<path stroke="#a34733" stroke-width="5" d="M70 145H95 M522 145H547"/>
+<path stroke="#a34733" stroke-width="1.5" stroke-dasharray="4 4" d="M95 145H215 M547 145H785"/>
+<path stroke="#756d47" stroke-width="10" d="M200 105V271 M755 105V285"/>
+<path stroke="#a34733" stroke-width="5" d="M194 145H206 M749 145H761"/>
+</g>
+<g font-size="16">
+<text x="105" y="128">原柱炭线</text><text x="218" y="202">杖上 92 厘米</text>
+<text x="568" y="128">同一条原线</text><text x="765" y="204">100 厘米</text>
+<text x="145" y="313">门槛高 8 厘米</text><text x="641" y="313">槛</text><text x="738" y="313">屋内地面</text>
+<text x="47" y="346" font-weight="bold">第一次　杖立在槛，手指比线，尚未落炭</text>
+<text x="500" y="346" font-weight="bold">第二次　杖落实土，再抄三道炭线</text>
+</g></g></svg>

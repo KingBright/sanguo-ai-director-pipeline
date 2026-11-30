@@ -1,0 +1,149 @@
+{
+  "production": "sanguo",
+  "edition": "2026-11-30",
+  "assets": [
+    {
+      "file": "sets/master.jpg",
+      "role": "本片双人定妆及主场地的母图",
+      "native_title": "Man and woman talking indoors",
+      "parents": [],
+      "method": "flow_text_to_image",
+      "prompt": "单幅电影剧照，原创实景质感，蜀汉时期西县普通居民土屋的内门，阴天散射光。机位在屋内正对土墙上的旧木门。门外青灰天，门内硬土地面有一块明显比门槛低的平地。门的左侧旧木柱上有三道不同高度横炭痕，最高不过成人胸口，树纹真实。画面左边是十九岁东汉末年的姑娘董禾，宽颧、浓直眉、肤色晒暖、辫子盘在颈后，灰荞色交领短襦、土红色束裙，一手指门框较低的横线。画右是来自当代的青年展陈木工季衡，三十多岁，窄脸、剪短头发，无胡无眼镜，一件褪成墨绿的现代工装衬衣和灰长裤，有木屑。他拿一根直直的细浅色行杖竖在门边，神态认真地听董禾说话。平视双人中全景，两张脸互不遮挡，手脚和门槛层差可见。黑泥、炭灰、草褐，逆光不过曝，真实粗粝16毫米纪录片剧照。无文字、兵器、篷帐、盔甲、动漫和分栏。",
+      "original_sha256": "7a34b7d821d8f3e296c416aa08a14c59e3a612709011949ef2851765a49d1719",
+      "sha256": "52ebb6aca329d6c04eb013e073957d581e27c299ea6dee446f11eee23f78c4c7",
+      "original_size": [
+        1376,
+        768
+      ]
+    },
+    {
+      "file": "sets/block-geometry.jpg",
+      "role": "道具组为本片绘制的著力点构图，用于生成槛顶起始帧。",
+      "parents": [],
+      "method": "original_geometry_drawing",
+      "sha256": "bb94c49d3ddcefe1e9348d5a977adc2e4afaf6e8f689b092277e3d8ff3de666b"
+    },
+    {
+      "file": "sets/gallery.jpg",
+      "role": "展厅的现代施工手与展台底槽。",
+      "native_title": "Hands assembling museum wooden f…",
+      "parents": [],
+      "method": "flow_text_to_image",
+      "prompt": "当代县博物馆闭馆后，纪实电影中一幅很近的细节。画面主体是展陈木工的手（只有手部，不拍脸，暗绿现代工装袖子），正在把一根浅色复原木门框装进浅灰色展台的预留底槽。白色劳保手套压着木纹，展厅混凝土光地面与现代铝制脚架在远处失焦，灰白无尘，现代物件没有文字。日常、真实，平视，65mm特写，柔和顶光与暗木素色。这个门框没有炭线没有古代人，没有任何人物全身、没有文字，横屏16:9。",
+      "original_sha256": "832b2dd47d1ea05beb304f93809ca23ca44742f1ebc95d192be10832474636bf",
+      "sha256": "ac1066089c6c8a2eef64c47006a435158c45868391cf38cde26d170e3598b14e"
+    },
+    {
+      "file": "sets/threshold.jpg",
+      "role": "屋内泥地、柱与两人的衣色。此图的杖已在土面，不能作为首次比线的起点。",
+      "native_title": "木工和少女手杖特写",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "使用同一民居、同一衣服和人物手部。木工穿墨绿色袖，双手只扶一根淡色直杖；少女的灰袖只伸出一只手指向屋里的泥地。低机位聚焦竖直杖底、门槛与旧门柱；机位在屋内朝门外，棕土泥地在近处，比横跨门洞的旧木门槛低半个手掌。只有一根杖，其底端此刻明显错误地站在门槛上。门柱及其三道儿童身高细炭线在左，脚印在内侧较低地面。拍成单幅剧情特写，足以看清两种高度。无文字，无箭头，无拼图，无多余人物，环境为阴天的西县民居。",
+      "original_sha256": "449aec24539d484fb5aece9943c5819c4e76ef31657e54a08bb534d85051aba2",
+      "sha256": "03831fa7059261dbf4dca3085808895c532c7b0a1343678d82574eb994f499b9"
+    },
+    {
+      "file": "sets/on-the-sill.jpg",
+      "role": "首次比线的真实起点，杖底压在槛顶。",
+      "native_title": "Wooden staff pressing wooden thr…",
+      "parents": [
+        "sets/block-geometry.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "请将这张道具组色块几何示意按原几何一比一拍成写实电影细部。在侧前角度，只拍一个竖直淡木行杖的最下面十五厘米和木门槛。画面正中央，杖的平底明确压在宽厚门槛的上表面，中间没有空气。槛顶平面横贯画面左和中区，前缘比低处泥地有清楚的一掌落差。靠摄影机的泥地明显较低且空着，现在没有任何杖在泥地上。木槛与深褐泥地材质完全不同。远景只露灰衣女子和墨绿袖木工的衣摆，焦点全在杖底接触槛顶的印痕。同属西县土屋阴天场景，写实，无图解，深度真实。正对门的旧构图不用，改贴地侧拍，画面主体是槛上的着力位置。",
+      "original_sha256": "5a40b386b4166a72b06825308cd8723208e173df4a7bd1c226f09b47ff8cd671",
+      "sha256": "04ebe4b117cd134214cae271759d2db061cdafe7576dfcd7bb1bb51faf120fe6"
+    },
+    {
+      "file": "sets/on-the-floor.jpg",
+      "role": "现场动作的结束状态，供接戏。",
+      "method": "frame_at_7.6s",
+      "parents": [
+        "episodes/ep01_inside_mark/rehearsal.mp4"
+      ],
+      "sha256": "0b114596f5fb5ee3f7c8427be23f6996d1aaba8cbe637c5f30e4fdf48c8c5dd6"
+    },
+    {
+      "file": "characters/images/JiHeng.jpg",
+      "role": "季衡定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        893,
+        25,
+        298,
+        390
+      ],
+      "sha256": "cca0aa1eb2678bed15f8aa0c96c087f8f1052868dcf5db6a5593f6e77b87c74f",
+      "native_character_reopened": true
+    },
+    {
+      "file": "characters/images/DongHe.jpg",
+      "role": "董禾定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        404,
+        80,
+        294,
+        390
+      ],
+      "sha256": "baab211632ebf3c2bd6089cf582794f39e229fd933b2a1ca1510040d472551f5",
+      "native_character_reopened": true
+    },
+    {
+      "file": "episodes/ep01_inside_mark/rehearsal.mp4",
+      "role": "关键动作试演，非全片",
+      "method": "flow_frame_to_video_native_audio",
+      "native_title": "Woman lifting walking stick",
+      "parents": [
+        "sets/on-the-sill.jpg"
+      ],
+      "prompt": "实拍道具特写，八秒一镜，首帧那一根杖底压在木槛顶。前三秒保持槛顶着力点清楚，女子画外温和说‘门里量的。’随后深绿袖的手将唯一一根杖直直提起约两寸，朝摄影机向前移动，跨过木槛前缘，再放低直到杖底紧贴近景泥地。摄影机完全静止，画内始终含槛顶和杖根，木槛本身完全不动。结尾三秒杖根压在泥地，无滑动无第二根杖。只听先轻碰木、后闷碰土，两者的落差可见可听。无字幕无音乐。",
+      "sha256": "fd30913bab821c89dfd54654c5f8937929f27ed71188f449c203394382a62d2d",
+      "original_sha256": "5057dd749e5b3df2992b2b952b49f2fd60d29fe26a911cf81a215c544c65b4e1",
+      "native_stream_sha256": {
+        "video": "1e9fcf6b373c51d74a8485a7ee10d082c584753f0a927fea7396b73fb3109ef0",
+        "audio": "895210626b894c20ecab7893224be7cc45cbdbf7b6a085a8a358082654f93691"
+      },
+      "technical": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "192"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "nb_frames": "377"
+          }
+        ],
+        "format": {
+          "duration": "8.042667"
+        }
+      }
+    }
+  ]
+}

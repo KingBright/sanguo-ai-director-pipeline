@@ -248,41 +248,18 @@ fn test_episodes_lint_cleanly() {
         .unwrap()
         .to_path_buf();
 
-    let linter = DirectorLinter::new(&ws_root);
-
-    let ep02_path = ws_root.join("episodes").join("ep02_orientation").join("movie.toml");
-    if ep02_path.exists() {
-        let report = linter.lint_manifest_file(&ep02_path).expect("Failed to lint ep02");
-        assert!(
-            report.passed,
-            "ep02_orientation failed lint: error_count={}, issues: {:?}",
-            report.error_count, report.issues
-        );
-        assert_eq!(report.error_count, 0, "ep02_orientation should have 0 errors");
-    }
-
-    let ep04_path = ws_root.join("episodes").join("ep04_beifa").join("movie.toml");
-    if ep04_path.exists() {
-        let report = linter.lint_manifest_file(&ep04_path).expect("Failed to lint ep04");
-        assert!(
-            report.passed,
-            "ep04_beifa failed lint: error_count={}, issues: {:?}",
-            report.error_count, report.issues
-        );
-        assert_eq!(report.error_count, 0, "ep04_beifa should have 0 errors");
-    }
-
-    let alien_thief_root = ws_root.join("projects").join("alien_thief");
-    let alien_thief_manifest = alien_thief_root.join("episodes").join("ep01_lottery_heist").join("movie.toml");
-    if alien_thief_manifest.exists() {
-        let alien_linter = DirectorLinter::new(&alien_thief_root);
-        let report = alien_linter.lint_manifest_file(&alien_thief_manifest).expect("Failed to lint alien_thief ep01");
-        assert!(
-            report.passed,
-            "alien_thief ep01 failed lint: error_count={}, issues: {:?}",
-            report.error_count, report.issues
-        );
-        assert_eq!(report.error_count, 0, "alien_thief ep01 should have 0 errors");
-        assert_eq!(report.issues.len(), 0, "alien_thief ep01 should have 0 warnings and 0 errors");
+    let projects = director_core::config::WorkspacePaths::discover_all_projects(&ws_root);
+    for project in projects {
+        let linter = DirectorLinter::new(&project.base_dir);
+        let mut count = 0;
+        for entry in std::fs::read_dir(project.base_dir.join("episodes")).unwrap() {
+            let manifest = entry.unwrap().path().join("movie.toml");
+            if manifest.is_file() {
+                let report = linter.lint_manifest_file(&manifest).unwrap();
+                assert!(report.passed, "{}: {:?}", manifest.display(), report.issues);
+                count += 1;
+            }
+        }
+        assert!(count > 0, "No active episodes for {}", project.active_project_id);
     }
 }

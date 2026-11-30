@@ -1,0 +1,123 @@
+{
+  "production": "alien_thief",
+  "edition": "2026-11-30",
+  "assets": [
+    {
+      "file": "sets/master.jpg",
+      "role": "本片双人定妆及主场地的母图",
+      "native_title": "Paper puppet characters on stage",
+      "parents": [],
+      "method": "flow_text_to_image",
+      "prompt": "原创儿童奇幻短片的单幅实体定格剧照，微缩纸偶剧场，舞台是米白色磨砂纸面，幕是深靛色丝绒，左上只有一枚铝罩灯，投影统一朝右后方。宽大的舞台中央有一张轮廓清楚、边缘能够卷起的深靛色薄毡影皮。画左主角小偷名绒团，橘红倒梨形的小毛毡外星偶，头顶三枚奶白绒绒小冠毛，两颗小黑圆眼，两只短翅手和两只平足，穿窄腰墨蓝短马甲。画右成年清场工名铜铃，足足高出半个头，青铜绿风琴褶长身、米白杏眼、两臂，两条细靛腿，赭黄色工具围裙，手里一把宽大的素色软扫帚。舞台板缝前有几片金色碎纸，扫帚转向和薄影皮边缘的独特缺口相呼应。二人身体完整，剪影区在双脚附近保持清楚。纤维、手工接缝、拇指压痕可见，舞台侧翼在右，一幅场面、无文字、无霓虹、无现实动物、无帽子、无武器、无多格漫画。",
+      "original_sha256": "94cfce6c2a7832a98009e053d409d185039912dfc01b770a16f56a992a2b0ff3",
+      "sha256": "d1b0c72d09942439d1fb1c44e3e20211fd05813e97b35dc725203c6705210afd",
+      "original_size": [
+        1376,
+        768
+      ]
+    },
+    {
+      "file": "sets/shadow-edge.jpg",
+      "role": "早期动作试验用的舞者形态，生成动作会自行立起，仅用于比较。",
+      "native_title": "Felt puppets performing on stage",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "保留这两个毛毡演员、纸戏台、单侧台灯与原定装完全一致，让画面可以真的用来演：画面正中深靛影皮展开成优雅摇动的手工影偶剪影，有偏心弧形臂、明显V形缺口和不对称的卷尖，像定格的舞者。它是一张薄软有毛边的单层毡剪影，剪掉原来方毡的矩形大块底面，不得出现矩形布、地毯、毛毯、印在方毯上的造型。画面左侧橙色小偶看着影皮，右侧橄榄绿高个扫地偶两手持帚，帚头正在扫向最后一小片金纸，纸片贴近橙偶鞋尖，舞台为米白色。全身同框，三者在地面上都能区分，固定正面。",
+      "original_sha256": "46974e0e4ec65331bad8d5079b0f00c635801d08065e62d0173bb2f09eaa6ac4",
+      "sha256": "7af61141ea9b4a9d22f822925aa47f8fd599cae049bf3c72ce8426e1c73c23eb"
+    },
+    {
+      "file": "sets/flat-shadow.jpg",
+      "role": "现行影皮外观。卷尾与毛边保持平贴，停帚后小偷独自跳。",
+      "native_title": "Felt characters on stage",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "依据同一套手工毛毡角色、纸舞台、靛幕与单灯。正面略俯、完整台口。左侧的橙色绒团处在起舞前，右边高个清洁工铜铃双手扶稳一把扫帚，帚毛已停在最后一片金纸前。画幅中心地面只有一块深靛平铺的薄羊毛毡剪影片，边缘有辨认用的三角缺口。它紧贴纸面，扁平薄如一张纸，能看到毡纹和边缘，轮廓像一片展开的不对称叶子与单条卷尾，既没有人脸也没有双腿，没有直立角色形状；场内只有两只立体角色。灯影很淡。三者相互分开，没有大块矩形毯，没有白字和标记。",
+      "original_sha256": "60deb1a0548fc4d6ec11788a99b8b05cec083876c89529a169190a3ae579b3fb",
+      "sha256": "74099ea700d1ee04602ac2c6f97f78d550581257794bf589249a96826bba518a"
+    },
+    {
+      "file": "characters/images/RongTuan.jpg",
+      "role": "绒团定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        168,
+        224,
+        259,
+        425
+      ],
+      "sha256": "c7a5a1ee6d944d6cdd63d5e4f0c7b02c4e1a04e682d2a44a72c8607cd388eeb7",
+      "native_character_reopened": true
+    },
+    {
+      "file": "characters/images/TongLing.jpg",
+      "role": "铜铃定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        792,
+        122,
+        362,
+        523
+      ],
+      "sha256": "a302c35bc555a6734106506f3fbda88c3504ca63cdd1b9c1c2dfdeb19d9092cd",
+      "native_character_reopened": true
+    },
+    {
+      "file": "episodes/ep01_shadow_call/rehearsal.mp4",
+      "role": "关键动作试演，非全片",
+      "method": "flow_frame_to_video_native_audio",
+      "native_title": "毛毡手工定格动画八秒",
+      "parents": [
+        "sets/flat-shadow.jpg"
+      ],
+      "prompt": "八秒实体毛毡手工定格，全身双人和地面毡片同框。铜铃（高个、在右）因小偷脚挡住金纸而双手完全停住扫帚。始终停住不扫。中央地上的靛蓝毡片是一张薄薄的布，平铺原地，绝对静止，整整八秒V形缺口一毫米不动，不演变、不起身、不扭动。只有左侧朱橙色绒团做两个清楚的小跳，然后向右侧清洁工投去疑惑的眼神。最后一秒二者静止。没有任何其他角色，相机完全不动，无说话、配乐、字幕，无掌声；只有绒团毛毡小脚轻扑两声。",
+      "sha256": "c5dcf61003c8dfa7348bf7f3ad20307c768762a992e8978649d294b05b64759c",
+      "original_sha256": "ec60c5181e132c87c2638e6385d9bc50e459b9800d4a33b3374c7e07f3a34ace",
+      "native_stream_sha256": {
+        "video": "7f2f044571eeb103ad6ae782281105825233c3121e4510aa97d09c8cc99cd9e5",
+        "audio": "8fb07e03413a00ef7252a986d10394ce52d0033af4726b087ce6756fb44e62d4"
+      },
+      "technical": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "192"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "nb_frames": "377"
+          }
+        ],
+        "format": {
+          "duration": "8.042667"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "production": "last_batch_omni12",
+  "edition": "2026-11-30",
+  "assets": [
+    {
+      "file": "sets/master.jpg",
+      "role": "本片双人定妆及主场地的母图",
+      "native_title": "Sisters packing kitchen boxes",
+      "parents": [],
+      "method": "flow_text_to_image",
+      "prompt": "原创当代中国家庭电影，真实16毫米质感。一个正在搬空的工人住宅旧厨房，窗外白昼，青白方砖和磨花水磨石案台，画左老式家用灶上一个搪瓷小锅，画中案台并排两只同样大小的白瓷小碗，旁边是小葱碎和一碟红油，画右半开的木门和打好包的两只纸箱。画左是三十七岁的姐姐闻秋，宽额单眼皮、齐耳直短发，藏青色卷袖劳动衬衣，肩略向前；画右二十九岁的妹妹闻夏，窄脸、浅雀斑、长卷发束成低髻，姜褐色拉链外套，袖口沾细面粉，正在拆干净筷子。姐妹彼此面对而非正对镜头，眼神可读，手不遮挡碗，双人中景。柔和冷绿日光从左窗滑入，人物皮肤自然，少量红油为画面暖色。单幅连贯实景，无饭店、儿童、披萨、菜单、照片遗像、字幕、水印或拼版。",
+      "original_sha256": "86255fd3ee781dbfae87f201ae97ce8e1fa36d6cadc59e3186ffd150be717a91",
+      "sha256": "38dcaf0317e584e8b6b3132db91ce7daace2af4de3556519b1a287efe01ea41b",
+      "original_size": [
+        1376,
+        768
+      ]
+    },
+    {
+      "file": "sets/clear-bowls.jpg",
+      "role": "清水面已分碗，两人还没有加调料。",
+      "native_title": "Two sisters preparing noodles",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "参考同一对姐妹与同一青绿窗光下的水磨石旧厨房，拍摄用于分面以后、调味之前的干净起始帧。摄影机略俯仍看得见画面左侧短发姐姐藏青卷袖、右侧低束发妹妹姜衣的脸。案台前两只白瓷小碗挨着，各有一小份完全没有调味的清汤细面，面条清楚，份量都小。中间一小碟葱花，右边红油碟及一把小勺，两人手中还没有碗。灶上的搪瓷锅留在画面左端，青白窗光，布景不变。两人视线落在碗上，电影双人中景，无第三人、无字幕、无字、无人端碗。",
+      "original_sha256": "f21de69057ec27d74be17c2517f4dadedcc3c943a4ffc7ba2c05167023a74d90",
+      "sha256": "6b4806dbc5ed4325cd9edd3ec4423b578d11e42801bf1fa5e267271c8c514730"
+    },
+    {
+      "file": "sets/spicy-bowl.jpg",
+      "role": "只有一只红油碗，藏青袖将碗递给姜色袖。",
+      "native_title": "Two people passing noodle bowl",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "method": "flow_reference_image",
+      "prompt": "紧凑实拍特写，保持参考图窗光、姐妹衣服与道具完全相同，改用新的俯侧近景，人物脸不必入画。水磨石案面上画面正中央只有一只盛着少量面条的小白碗，汤面一圈清晰可见的红油，几滴绯红油珠浮在面条上，颜色醒目。短发姐姐的藏青袖手捏住碗的左沿，姜色袖妹妹的空手在右侧等接这同一只碗。另一只清汤碗在画框外，红油已加好，画内只有这一只完整的红油碗。横幅无字，焦点锁两手与红油，严禁任何盛面的大锅、第二只碗盘、勺子入画。",
+      "original_sha256": "cc19bbb3de1250774113d6ab66ff5226ef1b9594f1c7a066421c4310cb682b33",
+      "sha256": "ab95607eca6c6d2454a13818a5621d7d5eaad378f15229524c28670519b8a4bd"
+    },
+    {
+      "file": "characters/images/WenQiu.jpg",
+      "role": "闻秋定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        379,
+        85,
+        285,
+        370
+      ],
+      "sha256": "c48722be4aa7153aabe733b53468c4e0d36c2f60238881da1a412da41c49abf9",
+      "native_character_reopened": true
+    },
+    {
+      "file": "characters/images/WenXia.jpg",
+      "role": "闻夏定妆",
+      "method": "crop_original_flow_image",
+      "parents": [
+        "sets/master.jpg"
+      ],
+      "original_canvas": [
+        1376,
+        768
+      ],
+      "crop_xywh": [
+        774,
+        83,
+        290,
+        370
+      ],
+      "sha256": "a87279f0754ed8ef1659e94bd362a02896c7122b62c49461bb741e0eed5e0985",
+      "native_character_reopened": true
+    },
+    {
+      "file": "episodes/ep01_two_bowls/rehearsal.mp4",
+      "role": "关键动作试演，非全片",
+      "method": "flow_frame_to_video_native_audio",
+      "native_title": "Two hands passing noodle bowl",
+      "parents": [
+        "sets/spicy-bowl.jpg"
+      ],
+      "prompt": "八秒家庭电影插入，特写，一只碗两只手。碗内清晰可见红油面，自第一帧起红色一直保留到最后。同一只白瓷小碗起初在画面左侧藏青袖姐姐手中，她以很平常的速度沿石面向右推过中线。画面右侧姜褐袖妹妹伸手接牢，她把同一碗托离案面一寸，停住。姐姐松手，空手收回。只有这一个可见的红油面碗，没有任何其他碗可拿。没有任何对白或快门，没有配乐，只有瓷擦台面和手接碗声，固定焦段。",
+      "sha256": "c1a722bce9933bc034b404f87751085869173340b0ec4035c7cf049fff5a60a1",
+      "original_sha256": "47b8f01852aaba7f104ccb2b130cf6be04438626237436394a957bd0ddc7501c",
+      "native_stream_sha256": {
+        "video": "119b28eb56a25cc82da1887e5938645749c82eeff966c7c33c87bf9774326f1c",
+        "audio": "d89c43b7bd37faf901539c2b541624889705aadeaca5506346c6fee2e26621f7"
+      },
+      "technical": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "r_frame_rate": "24/1",
+            "nb_frames": "192"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "nb_frames": "377"
+          }
+        ],
+        "format": {
+          "duration": "8.042667"
+        }
+      }
+    }
+  ]
+}
